@@ -1,21 +1,21 @@
-"use client";
-
-import { ArrowUpRight, MessageCircle, Phone } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { ArrowUpRight, MapPin, MessageCircle, Phone } from "lucide-react";
+import { getTranslations } from "next-intl/server";
 import { InstagramIcon } from "@/components/ui/Icons";
 import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
 import { ThemeSwitcher } from "@/components/ui/ThemeSwitcher";
 import { Link } from "@/i18n/navigation";
 import { BRAND, NAV_SECTIONS } from "@/lib/brand";
 
-const SERVICE_KEYS = ["ppf", "ceramic", "correction", "interior"] as const;
+const SERVICE_KEYS = ["wash", "correction", "detailing", "ceramic", "ppf"] as const;
 
-export function Footer() {
-  const tFooter = useTranslations("Footer");
-  const tNav = useTranslations("Navigation");
-  const tServices = useTranslations("Services");
-  const tContact = useTranslations("Contact");
-  const tCommon = useTranslations("Common");
+export async function Footer() {
+  const [tFooter, tNav, tServices, tContact, tCommon] = await Promise.all([
+    getTranslations("Footer"),
+    getTranslations("Navigation"),
+    getTranslations("Services"),
+    getTranslations("Contact"),
+    getTranslations("Common"),
+  ]);
   const year = new Date().getFullYear();
 
   return (
@@ -123,15 +123,37 @@ export function Footer() {
                   <ArrowUpRight className="h-3.5 w-3.5 rtl:-scale-x-100" aria-hidden="true" />
                 </a>
               </li>
+              <li className="border-t border-[var(--border-subtle)] pt-3">
+                <a
+                  href={BRAND.mapsHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex items-start gap-2.5 text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+                >
+                  <MapPin className="mt-0.5 h-4 w-4 shrink-0" strokeWidth={1.6} aria-hidden="true" />
+                  <span>
+                    <span dir="ltr" className="block text-start leading-relaxed">
+                      {tContact("address")}
+                    </span>
+                    <span className="mt-1 inline-flex items-center gap-1 text-xs text-[var(--text-muted)] transition-colors group-hover:text-[var(--text-primary)]">
+                      {tContact("mapsLabel")}
+                      <ArrowUpRight className="h-3 w-3 rtl:-scale-x-100" aria-hidden="true" />
+                    </span>
+                  </span>
+                </a>
+              </li>
             </ul>
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-[var(--border-subtle)] pt-6 text-xs text-[var(--text-muted)] sm:flex-row sm:items-center">
+        <div className="mt-12 flex flex-col gap-5 border-t border-[var(--border-subtle)] pt-6 text-xs text-[var(--text-muted)] sm:flex-row sm:items-center sm:justify-between">
           <p>{tFooter("rights", { year })}</p>
+          <p className="text-[0.6875rem] tracking-[0.04em] text-[var(--text-muted)]">
+            {tFooter("developerCredit")}
+          </p>
           <a
             href="#main-content"
-            className="text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+            className="footer-top-link text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
           >
             {tCommon("backToTop")}
           </a>

@@ -1,6 +1,7 @@
 "use client";
 
 import { useLayoutEffect, useRef, type ReactNode } from "react";
+import { useLocale } from "next-intl";
 import {
   animateMaskedReveal,
   animateParallax,
@@ -26,6 +27,7 @@ export function TextReveal({
 }: TextRevealProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const innerRef = useRef<HTMLDivElement>(null);
+  const locale = useLocale();
 
   useLayoutEffect(() => {
     const container = containerRef.current;
@@ -52,7 +54,7 @@ export function TextReveal({
         });
       },
     });
-  }, [delay, triggerOnScroll, yOffset]);
+  }, [delay, locale, triggerOnScroll, yOffset]);
 
   return (
     <div ref={containerRef} className={`overflow-hidden ${className}`}>
@@ -77,6 +79,7 @@ export function MaskedReveal({
   triggerOnScroll = true,
 }: MaskedRevealProps) {
   const containerRef = useRef<HTMLDivElement>(null);
+  const locale = useLocale();
 
   useLayoutEffect(() => {
     const container = containerRef.current;
@@ -102,7 +105,7 @@ export function MaskedReveal({
         });
       },
     });
-  }, [delay, direction, triggerOnScroll]);
+  }, [delay, direction, locale, triggerOnScroll]);
 
   return (
     <div ref={containerRef} className={`overflow-hidden ${className}`}>
@@ -124,6 +127,7 @@ export function Parallax({
 }: ParallaxProps) {
   const wrapperRef = useRef<HTMLDivElement>(null);
   const innerRef = useRef<HTMLDivElement>(null);
+  const locale = useLocale();
 
   useLayoutEffect(() => {
     const wrapper = wrapperRef.current;
@@ -146,7 +150,7 @@ export function Parallax({
         });
       },
     });
-  }, [yPercent]);
+  }, [locale, yPercent]);
 
   return (
     <div ref={wrapperRef} className={`overflow-hidden ${className}`}>
@@ -169,6 +173,7 @@ export function PinnedSection({
   end = "+=110%",
 }: PinnedSectionProps) {
   const sectionRef = useRef<HTMLElement>(null);
+  const locale = useLocale();
 
   useLayoutEffect(() => {
     const section = sectionRef.current;
@@ -188,7 +193,7 @@ export function PinnedSection({
         });
       },
     });
-  }, [end]);
+  }, [end, locale]);
 
   return (
     <section ref={sectionRef} id={id} className={className}>

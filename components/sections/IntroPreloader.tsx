@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useLayoutEffect, useRef } from "react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { createGsapScope, gsap, MOTION } from "@/lib/animation";
 import { INTRO_STORAGE_KEY } from "@/lib/intro";
 
@@ -10,6 +10,8 @@ export function IntroPreloader() {
   const lineRef = useRef<HTMLDivElement>(null);
   const wordmarkRef = useRef<HTMLDivElement>(null);
   const timelineRef = useRef<gsap.core.Timeline | null>(null);
+  const skipContextRef = useRef<gsap.Context | null>(null);
+  const locale = useLocale();
   const tIntro = useTranslations("Intro");
   const tCommon = useTranslations("Common");
 
@@ -23,6 +25,8 @@ export function IntroPreloader() {
   }, []);
 
   const handleSkip = useCallback(() => {
+    skipContextRef.current?.revert();
+    skipContextRef.current = null;
     timelineRef.current?.kill();
     const overlay = overlayRef.current;
     if (!overlay) {
@@ -30,12 +34,18 @@ export function IntroPreloader() {
       return;
     }
 
-    gsap.to(overlay, {
-      yPercent: -100,
-      duration: 0.35,
-      ease: MOTION.easeInOutQuart,
-      onComplete: markSeenAndClose,
-    });
+    skipContextRef.current = gsap.context(() => {
+      gsap.to(overlay, {
+        yPercent: -100,
+        duration: 0.35,
+        ease: MOTION.easeInOutQuart,
+        onComplete: () => {
+          markSeenAndClose();
+          skipContextRef.current?.revert();
+          skipContextRef.current = null;
+        },
+      });
+    }, overlay);
   }, [markSeenAndClose]);
 
   useLayoutEffect(() => {
@@ -51,7 +61,7 @@ export function IntroPreloader() {
       return;
     }
 
-    return createGsapScope(overlay, () => {
+    const cleanupScope = createGsapScope(overlay, () => {
       const tl = gsap.timeline({
         onComplete: markSeenAndClose,
       });
@@ -79,7 +89,14 @@ export function IntroPreloader() {
           0.62
         );
     });
-  }, [markSeenAndClose]);
+
+    return () => {
+      cleanupScope();
+      skipContextRef.current?.revert();
+      skipContextRef.current = null;
+      timelineRef.current = null;
+    };
+  }, [locale, markSeenAndClose]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {

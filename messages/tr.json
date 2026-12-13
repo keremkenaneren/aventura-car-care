@@ -53,58 +53,96 @@
     "skip": "Geç"
   },
   "Services": {
-    "eyebrow": "Hizmet Alanları",
-    "heading": "Yüzey Koruma & Bakım",
-    "intro": "Aracınızın boya, cam, jant ve kabin dokularını uzun vadeli korumak ve ilk günkü derinliğine kavuşturmak için yapılandırılmış uygulamalar.",
+    "eyebrow": "Her yüzeyin kendi yaklaşımı",
+    "heading": "Yüzeylerle çalışmanın beş yolu.",
+    "intro": "Özenle seçilmiş bir başlangıç noktası belirleyin. Uygun işlem araca, malzemelerine ve korumak istediğiniz görünüme göre değişir.",
+    "studyLabel": "Yüzey çalışması · değiştirilebilir görsel",
     "items": {
-      "ppf": {
-        "title": "Boya Koruma Filmi (PPF)",
-        "description": "Taş izleri, yol kalıntıları ve dış etkenlere karşı şeffaf veya mat bitişli yüksek dayanımlı yüzey kalkanı."
+      "wash": {
+        "title": "Premium Araç Yıkama",
+        "description": "Boya, cam, jant ve dış trim yüzeylerine odaklanan; her yüzey için kullanılan sıra ve ekipmanların gözetildiği özenli bir yıkama.",
+        "focus": "Durulama · temizlik · bitiş"
+      },
+      "correction": {
+        "title": "Boya Düzeltme & Polisaj (Pasta Cila)",
+        "description": "Görünür hare ve yüzey izlerini inceltmek için kontrollü makine polisajı. Uygulama, boyanın incelenmesinden sonra belirlenir.",
+        "focus": "İncele · düzelt · kontrol et"
+      },
+      "detailing": {
+        "title": "İç & Dış Detaylı Temizlik",
+        "description": "Kabin ve dış yüzeylerin kapsamlı temizliği; her malzemeye uygun ürün ve yöntemlerle uygulanır.",
+        "focus": "Kabin · gövde · detaylar"
       },
       "ceramic": {
         "title": "Seramik Kaplama",
-        "description": "Boya, cam ve jant yüzeylerinde hidrofobik koruma, derin parlaklık ve kolay temizlenebilirlik sağlayan kalıcı bariyer."
+        "description": "Hazırlanmış boyaya koruyucu katman ve net bir yansıma kazandırmak için uygulanan kaplama. Yüzey hazırlığı sürecin parçasıdır.",
+        "focus": "Hazırla · uygula · incele"
       },
-      "correction": {
-        "title": "Çok Aşamalı Boya Düzeltme",
-        "description": "Hare, kılcal çizik ve oksidasyonu kontrollü polisaj adımlarıyla gidererek optik netliği geri kazandıran işlem."
-      },
-      "interior": {
-        "title": "Detaylı Kabin Bakımı",
-        "description": "Deri, Alcantara, ahşap ve piyano siyahı trim yüzeylerin dokusuna uygun ürünlerle hassas temizlik ve koruma."
+      "ppf": {
+        "title": "PPF / TPU 200 Mikron Boya Koruma Filmi",
+        "description": "Araca özel kaplama alanı ve bitişi uygulama öncesinde değerlendirilen şeffaf boya koruma filmi.",
+        "focus": "Planla · uygula · bitir"
       }
     }
   },
   "Process": {
-    "eyebrow": "Çalışma Disiplini",
-    "heading": "Her Uygulamada Üç Temel Aşama",
+    "eyebrow": "Detaylandırma deneyimi",
+    "heading": "Yakından bak. Özenle çalış.",
+    "lead": "Ölçülü bir sıra, düzeltme veya koruma başlamadan önce yüzeyi anlaşılır kılar.",
+    "visualLabel": "Soyut yüzey çalışması · stüdyo detay fotoğrafıyla değiştirilebilir",
     "steps": {
       "inspection": {
-        "title": "01 — Teşhis & Ölçüm",
-        "description": "Çok açılı detay aydınlatması altında boya kalınlığı ve yüzey kusurlarının incelenmesi."
+        "title": "İnceleme",
+        "description": "Yüzeyi uygun ışıkta inceleyin; işlem seçmeden önce dikkat gerektiren noktaları belirleyin."
       },
       "preparation": {
-        "title": "02 — Arındırma & Düzeltme",
-        "description": "Kimyasal ve mekanik dekontaminasyon sonrası aracın boya yapısına uygun polisaj uygulaması."
+        "title": "Hazırlık",
+        "description": "Seçilen alanı temizleyip hazırlayarak sonraki adımın özenle uygulanmasına zemin hazırlayın."
       },
       "protection": {
-        "title": "03 — Koruma & Teslimat",
-        "description": "Steril ortamda film veya kaplama uygulaması, kürlenme kontrolü ve son ışık denetimi."
+        "title": "Koruma",
+        "description": "Seçilen filmi veya kaplamayı uygulayın; ardından bitmiş yüzeyi stüdyo ışığında inceleyin."
       }
     }
   },
   "Craft": {
-    "eyebrow": "Stüdyo Yaklaşımı",
-    "heading": "Mimari Düzen, Yüksek Dikkat",
-    "body": "Bu sayfa iskeleti Faz 2 kapsamında dil, tema ve gezinme altyapısını doğrulamak üzere hazırlanmıştır; tam görsel vitrin ve bölüm içerikleri sonraki fazlarda eklenecektir."
+    "eyebrow": "Stüdyonun bakış açısı",
+    "heading": "Fark, ışığın görünür kıldıklarında saklı.",
+    "body": "Boyaya, malzemeye ve forma daha sakin bir bakış. Her karar, önümüzdeki yüzeyi anlamakla başlar.",
+    "notes": {
+      "light": "Işık, en küçük değişimi görünür kılar.",
+      "surface": "Her malzemenin kendine özgü bir dokunuşa ihtiyacı vardır.",
+      "time": "İyi iş, özen için alan bırakır."
+    }
+  },
+  "Showcase": {
+    "eyebrow": "Otomotiv çalışmaları",
+    "heading": "Sekiz siluet. Tek bir özenli kadraj.",
+    "instruction": "Keşfetmek için sürükleyin veya kaydırın",
+    "railLabel": "Yatay otomotiv vitrini; araçları keşfetmek için kaydırın",
+    "visualLabel": "İllüstratif görsel çalışma · üretici bağlantısı yoktur",
+    "models": {
+      "rangeRover": { "name": "Range Rover", "category": "Yontulmuş güçlü form", "line": "Dik profil, sakin bir ışıkla çizildi." },
+      "mercedesBenz": { "name": "Mercedes-Benz", "category": "Modern sedan", "line": "Uzun çizgiler ve ölçülü sadelik." },
+      "mercedesAmg": { "name": "Mercedes-AMG", "category": "Performans formu", "line": "Gölgede tutulan alçak bir duruş." },
+      "gClass": { "name": "G-Class", "category": "Mimari ikon", "line": "Tanıdık bir hat, en yalın hâliyle." },
+      "maybach": { "name": "Maybach", "category": "Üst sınıf siluet", "line": "Uzatılmış profil, yumuşak bir bitiş." },
+      "audi": { "name": "Audi", "category": "İleriye dönük tasarım", "line": "Yansıyan ışık boyunca temiz bir çizgi." },
+      "volkswagen": { "name": "Volkswagen", "category": "Gündelik form", "line": "Özenle kurgulanmış kompakt bir biçim." },
+      "skoda": { "name": "Škoda", "category": "İşlevsel zarafet", "line": "Sade bir sonuca ulaşan uzun tavan çizgisi." }
+    }
   },
   "Contact": {
-    "eyebrow": "Doğrudan İletişim",
-    "heading": "Stüdyomuzla İletişime Geçin",
-    "description": "Aracınız için uygun bakım ve koruma kapsamını görüşmek üzere doğrudan telefon, WhatsApp veya Instagram üzerinden bize ulaşabilirsiniz.",
+    "eyebrow": "İstanbul · Başakşehir",
+    "heading": "İyi bakım, doğrudan bir sohbetle başlar.",
+    "description": "Arayın veya WhatsApp'tan yazın; aracınız için bakım seçeneklerini birlikte konuşalım. Randevular yalnızca telefon ve WhatsApp üzerinden alınır.",
     "phoneLabel": "Telefon",
     "whatsappLabel": "WhatsApp",
     "instagramLabel": "Instagram",
+    "mapsLabel": "Google Haritalar'da yol tarifi",
+    "addressLabel": "Stüdyomuzu ziyaret edin",
+    "address": "Olimpiyat Bulvarı, İsak Paşa Caddesi No:7, Başakşehir, İstanbul, Turkey 34494",
+    "mobileActionsLabel": "Hızlı iletişim",
     "whatsappHint": "Hızlı bilgi ve fotoğraf paylaşımı",
     "instagramHint": "Güncel uygulamalar ve stüdyo kareleri"
   },
@@ -114,6 +152,7 @@
     "servicesHeading": "Hizmetler",
     "contactHeading": "İletişim",
     "rights": "© {year} AVENTURA PREMIUM CAR CARE. Tüm hakları saklıdır.",
+    "developerCredit": "Designed & Developed by Kerem Kenan Eren",
     "preferencesLabel": "Görünüm & Dil"
   }
 }
