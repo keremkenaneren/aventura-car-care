@@ -89,19 +89,19 @@
   --color-accent-contrast: var(--accent-contrast);
   --color-surface-hover: var(--surface-hover);
 
-  --font-sans: var(--font-jakarta), var(--font-arabic), system-ui, -apple-system, sans-serif;
-  --font-display: var(--font-cormorant), var(--font-arabic), Georgia, serif;
-  --font-arabic: var(--font-arabic), system-ui, sans-serif;
+  --font-sans: var(--font-jakarta, system-ui), var(--font-arabic, system-ui), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-cormorant, Georgia), var(--font-arabic, Georgia), Georgia, serif;
+  --font-arabic: var(--font-arabic, system-ui), system-ui, sans-serif;
 }
 
 /* RTL typography calibration: preserve connected Arabic letterforms without negative tracking */
 [dir="rtl"] {
-  --font-sans: var(--font-arabic), system-ui, sans-serif;
-  --font-display: var(--font-arabic), system-ui, sans-serif;
+  --font-sans: var(--font-arabic, system-ui), system-ui, sans-serif;
+  --font-display: var(--font-arabic, system-ui), system-ui, sans-serif;
 }
 
 [dir="rtl"] body {
-  font-family: var(--font-arabic), system-ui, sans-serif;
+  font-family: var(--font-arabic, system-ui), system-ui, sans-serif;
   letter-spacing: 0;
 }
 
@@ -548,6 +548,22 @@ body {
 .contact-text-link:hover,
 .footer-top-link:hover {
   color: var(--text-primary);
+}
+
+.theme-switch-icon {
+  animation: theme-switch-in 240ms var(--ease-editorial);
+}
+
+@keyframes theme-switch-in {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 .mobile-contact-bar {

@@ -1,10 +1,8 @@
 "use client";
 
-import { AnimatePresence, motion } from "framer-motion";
 import { Moon, Sun } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useTheme } from "@/components/providers/ThemeProvider";
-import { useReducedMotion } from "@/hooks/useReducedMotion";
 
 interface ThemeSwitcherProps {
   showLabel?: boolean;
@@ -12,7 +10,6 @@ interface ThemeSwitcherProps {
 
 export function ThemeSwitcher({ showLabel = false }: ThemeSwitcherProps) {
   const { theme, mounted, toggleTheme } = useTheme();
-  const prefersReduced = useReducedMotion();
   const tA11y = useTranslations("Accessibility");
   const tCommon = useTranslations("Common");
 
@@ -31,32 +28,20 @@ export function ThemeSwitcher({ showLabel = false }: ThemeSwitcherProps) {
       <span className="relative flex h-4 w-4 items-center justify-center overflow-hidden">
         {!mounted ? (
           <span className="h-3.5 w-3.5 rounded-full border border-current opacity-60" />
+        ) : isDark ? (
+          <Moon
+            key="moon"
+            className="theme-switch-icon h-4 w-4"
+            strokeWidth={1.6}
+            aria-hidden="true"
+          />
         ) : (
-          <AnimatePresence mode="wait" initial={false}>
-            {isDark ? (
-              <motion.span
-                key="moon"
-                initial={prefersReduced ? false : { opacity: 0, rotate: -45, scale: 0.7 }}
-                animate={{ opacity: 1, rotate: 0, scale: 1 }}
-                exit={prefersReduced ? { opacity: 0 } : { opacity: 0, rotate: 45, scale: 0.7 }}
-                transition={{ duration: prefersReduced ? 0 : 0.24, ease: [0.22, 1, 0.36, 1] }}
-                className="flex items-center justify-center"
-              >
-                <Moon className="h-4 w-4" strokeWidth={1.6} aria-hidden="true" />
-              </motion.span>
-            ) : (
-              <motion.span
-                key="sun"
-                initial={prefersReduced ? false : { opacity: 0, rotate: 45, scale: 0.7 }}
-                animate={{ opacity: 1, rotate: 0, scale: 1 }}
-                exit={prefersReduced ? { opacity: 0 } : { opacity: 0, rotate: -45, scale: 0.7 }}
-                transition={{ duration: prefersReduced ? 0 : 0.24, ease: [0.22, 1, 0.36, 1] }}
-                className="flex items-center justify-center"
-              >
-                <Sun className="h-4 w-4" strokeWidth={1.6} aria-hidden="true" />
-              </motion.span>
-            )}
-          </AnimatePresence>
+          <Sun
+            key="sun"
+            className="theme-switch-icon h-4 w-4"
+            strokeWidth={1.6}
+            aria-hidden="true"
+          />
         )}
       </span>
       {showLabel && (

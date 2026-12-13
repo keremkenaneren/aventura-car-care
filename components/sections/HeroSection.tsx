@@ -3,7 +3,7 @@
 import { useLayoutEffect, useRef } from "react";
 import Image from "next/image";
 import { ArrowDown, MessageCircle, Phone } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import {
   animateTextReveal,
   createResponsiveGsapScope,
@@ -27,6 +27,7 @@ export function HeroSection() {
   const tHero = useTranslations("Hero");
   const tButtons = useTranslations("Buttons");
   const tNav = useTranslations("Navigation");
+  const locale = useLocale();
 
   useLayoutEffect(() => {
     const section = sectionRef.current;
@@ -149,7 +150,7 @@ export function HeroSection() {
         });
       },
     });
-  }, []);
+  }, [locale]);
 
   return (
     <section
@@ -168,7 +169,7 @@ export function HeroSection() {
           priority
           placeholder="blur"
           sizes="100vw"
-          quality={90}
+          quality={85}
           className="object-cover object-[72%_center] sm:object-right rtl:-scale-x-100"
         />
       </div>

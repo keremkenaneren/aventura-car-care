@@ -27,23 +27,24 @@ import { THEME_INIT_SCRIPT } from "@/lib/theme";
 
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin", "latin-ext"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "500", "600"],
   variable: "--font-jakarta",
   display: "swap",
 });
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin", "latin-ext"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["500"],
   variable: "--font-cormorant",
   display: "swap",
 });
 
 const ibmPlexArabic = IBM_Plex_Sans_Arabic({
   subsets: ["arabic", "latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "500", "600"],
   variable: "--font-arabic",
   display: "swap",
+  preload: false,
 });
 
 const OG_LOCALES: Record<AppLocale, string> = {
@@ -117,13 +118,17 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
   const messages = await getMessages();
   const dir = getDirection(locale);
+  const fontClassName =
+    locale === "ar"
+      ? ibmPlexArabic.variable
+      : `${plusJakarta.variable} ${cormorant.variable}`;
 
   return (
     <html
       lang={locale}
       dir={dir}
       suppressHydrationWarning
-      className={`${plusJakarta.variable} ${cormorant.variable} ${ibmPlexArabic.variable}`}
+      className={fontClassName}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />

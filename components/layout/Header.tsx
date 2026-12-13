@@ -1,16 +1,21 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { useState } from "react";
 import { Menu, MessageCircle } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { MobileMenu } from "@/components/layout/MobileMenu";
 import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
 import { ThemeSwitcher } from "@/components/ui/ThemeSwitcher";
 import { Link } from "@/i18n/navigation";
 import { BRAND, NAV_SECTIONS } from "@/lib/brand";
 
+const MobileMenu = dynamic(() =>
+  import("@/components/layout/MobileMenu").then((module) => module.MobileMenu),
+);
+
 export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [mobileMenuLoaded, setMobileMenuLoaded] = useState(false);
   const tNav = useTranslations("Navigation");
   const tA11y = useTranslations("Accessibility");
   const tCommon = useTranslations("Common");
@@ -68,7 +73,10 @@ export function Header() {
             <ThemeSwitcher />
             <button
               type="button"
-              onClick={() => setMobileOpen(true)}
+              onClick={() => {
+                setMobileMenuLoaded(true);
+                setMobileOpen(true);
+              }}
               aria-label={tA11y("openMenu")}
               aria-expanded={mobileOpen}
               className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-[var(--bg-elevated)] text-[var(--text-primary)] transition-colors hover:border-[var(--border-strong)]"
@@ -79,7 +87,9 @@ export function Header() {
         </div>
       </header>
 
-      <MobileMenu open={mobileOpen} onClose={() => setMobileOpen(false)} />
+      {mobileMenuLoaded && (
+        <MobileMenu open={mobileOpen} onClose={() => setMobileOpen(false)} />
+      )}
     </>
   );
 }

@@ -1,9 +1,7 @@
-"use client";
+import { getTranslations } from "next-intl/server";
 
-import { useTranslations } from "next-intl";
-
-export function SkipLink() {
-  const t = useTranslations("Accessibility");
+export async function SkipLink() {
+  const t = await getTranslations("Accessibility");
 
   return (
     <a

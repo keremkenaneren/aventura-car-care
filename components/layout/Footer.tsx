@@ -1,7 +1,5 @@
-"use client";
-
 import { ArrowUpRight, MapPin, MessageCircle, Phone } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 import { InstagramIcon } from "@/components/ui/Icons";
 import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
 import { ThemeSwitcher } from "@/components/ui/ThemeSwitcher";
@@ -10,13 +8,14 @@ import { BRAND, NAV_SECTIONS } from "@/lib/brand";
 
 const SERVICE_KEYS = ["wash", "correction", "detailing", "ceramic", "ppf"] as const;
 
-export function Footer() {
-  const tFooter = useTranslations("Footer");
-  const tNav = useTranslations("Navigation");
-  const tServices = useTranslations("Services");
-  const tContact = useTranslations("Contact");
-  const tCommon = useTranslations("Common");
-  const t = useTranslations("Contact");
+export async function Footer() {
+  const [tFooter, tNav, tServices, tContact, tCommon] = await Promise.all([
+    getTranslations("Footer"),
+    getTranslations("Navigation"),
+    getTranslations("Services"),
+    getTranslations("Contact"),
+    getTranslations("Common"),
+  ]);
   const year = new Date().getFullYear();
 
   return (
@@ -133,9 +132,11 @@ export function Footer() {
                 >
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0" strokeWidth={1.6} aria-hidden="true" />
                   <span>
-                    <span dir="ltr" className="block text-start leading-relaxed">{t("address")}</span>
+                    <span dir="ltr" className="block text-start leading-relaxed">
+                      {tContact("address")}
+                    </span>
                     <span className="mt-1 inline-flex items-center gap-1 text-xs text-[var(--text-muted)] transition-colors group-hover:text-[var(--text-primary)]">
-                      {t("mapsLabel")}
+                      {tContact("mapsLabel")}
                       <ArrowUpRight className="h-3 w-3 rtl:-scale-x-100" aria-hidden="true" />
                     </span>
                   </span>
