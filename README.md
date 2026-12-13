@@ -8,27 +8,30 @@ Editorial luxury automotive detailing & surface protection website built with **
 
 ## Development
 ```bash
+npm install
 npm run dev
+npm run lint
 npm run typecheck
 npm run build
 ```
+
+## Deployment
+
+Deploy this repository to Vercel using the default **Next.js** framework preset. Before the production deployment, set `NEXT_PUBLIC_SITE_URL` in the Vercel project's Production environment to the canonical HTTPS origin assigned to AVENTURA (for example, `https://your-domain.example` after replacing it with the real domain). The value is used for canonical/hreflang metadata, Open Graph URLs, JSON-LD, `sitemap.xml`, and `robots.txt`. Vercel preview builds fall back to their deployment URL; local development falls back to `http://localhost:3000`.
+
+No other environment variables or backend services are required. For a local setup, copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_SITE_URL` only when testing against a specific local or public origin.
 
 ## Replaceable Visuals & Media Guidelines
 
 All studio photography should be real, licensed, or studio-owned imagery with **no implied manufacturer partnerships or unauthorized brand badges**.
 
 ### Images to replace
-- **Hero Visual (`public/images/hero-placeholder.jpg`)**
-  - Currently uses an unbranded, debadged placeholder studio coupe image (`16:9` widescreen).
-  - Replace `public/images/hero-placeholder.jpg` directly with your final high-resolution studio photograph (recommended minimum `1920×1080`, `16:9` aspect ratio, `.jpg` or `.webp`), or update the static import in `components/sections/HeroSection.tsx`.
-  - `HeroSection` uses `next/image` with `priority`, `placeholder="blur"`, and `sizes="100vw"` for optimal LCP and automatic AVIF/WebP delivery. Do **not** add `priority` to below-the-fold images added in later phases.
-- **Automotive Showcase (eight vehicle photographs)**
-  - The current showcase uses original, logo-free vector silhouette studies, not photographs or customer-vehicle claims. Replace each visual with licensed or studio-owned, debadged imagery for Range Rover, Mercedes-Benz, Mercedes-AMG, G-Class, Maybach, Audi, Volkswagen, and Škoda.
-  - Keep the existing visual-study disclaimer unless the images are confirmed studio work; do not imply manufacturer partnerships.
-- **Service studies (five photographs)**
-  - The current wash, paint correction, interior/exterior detailing, ceramic coating, and PPF panels use abstract CSS surface studies. Replace with one licensed or studio-owned close-up for each service.
-- **Detailing experience (one macro photograph)**
-  - The current surface composition is an abstract graphic. Replace it with a studio-owned or licensed paint/detailing macro that does not imply a before/after result.
+- `public/images/hero-placeholder.jpg`: replace the hero's debadged coupe placeholder with an AVENTURA-owned or licensed studio photograph.
+- Automotive showcase: replace the eight logo-free vector studies with AVENTURA-owned or licensed, debadged photos representing Range Rover, Mercedes-Benz, Mercedes-AMG, G-Class, Maybach, Audi, Volkswagen, and Škoda. These are visual subjects only; do not imply manufacturer partnerships or customer ownership.
+- Services: replace the five abstract CSS studies with AVENTURA-owned or licensed close-up photos for Premium Car Wash, Paint Correction & Polishing, Interior & Exterior Detailing, Ceramic Coating, and PPF / TPU 200 Micron Paint Protection Film.
+- Detailing experience: replace the abstract surface graphic with an AVENTURA-owned or licensed paint/detailing macro. Do not present it as a before/after result.
+
+The hero is the only current raster photo placeholder. The showcase, service panels, and detailing macro are CSS/SVG artwork and have no photo files yet. When adding real assets, use `next/image`, provide localized meaningful alt text, and keep below-the-fold images lazy-loaded.
 
 ## Animation Architecture
 Reusable GSAP + ScrollTrigger utilities live in `lib/animation.ts` and `components/motion/AnimationPrimitives.tsx`:

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef, type RefObject } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, MessageCircle, Phone, X } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
@@ -15,9 +15,12 @@ import { BRAND, NAV_SECTIONS } from "@/lib/brand";
 interface MobileMenuProps {
   open: boolean;
   onClose: () => void;
+  triggerRef: RefObject<HTMLButtonElement | null>;
 }
 
-export function MobileMenu({ open, onClose }: MobileMenuProps) {
+export function MobileMenu({ open, onClose, triggerRef }: MobileMenuProps) {
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
   const locale = useLocale() as AppLocale;
   const isRtl = getDirection(locale) === "rtl";
   const prefersReduced = useReducedMotion();
@@ -29,21 +32,56 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
   useEffect(() => {
     if (!open) return;
 
-    const prevOverflow = document.body.style.overflow;
+    const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
 
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
         onClose();
+        return;
+      }
+
+      if (event.key !== "Tab") {
+        return;
+      }
+
+      const dialog = dialogRef.current;
+      const focusableElements = dialog
+        ? Array.from(
+            dialog.querySelectorAll<HTMLElement>(
+              'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])',
+            ),
+          ).filter((element) => element.getClientRects().length > 0)
+        : [];
+      const firstElement = focusableElements[0];
+      const lastElement = focusableElements[focusableElements.length - 1];
+      const focusIsOutsideDialog = !dialog?.contains(document.activeElement);
+
+      if (
+        event.shiftKey &&
+        (document.activeElement === firstElement || focusIsOutsideDialog)
+      ) {
+        event.preventDefault();
+        lastElement?.focus();
+      } else if (
+        !event.shiftKey &&
+        (document.activeElement === lastElement || focusIsOutsideDialog)
+      ) {
+        event.preventDefault();
+        firstElement?.focus();
       }
     };
 
-    window.addEventListener("keydown", handleKeyDown);
+    closeButtonRef.current?.focus();
+    document.addEventListener("keydown", handleKeyDown);
     return () => {
-      document.body.style.overflow = prevOverflow;
-      window.removeEventListener("keydown", handleKeyDown);
+      document.body.style.overflow = previousOverflow;
+      document.removeEventListener("keydown", handleKeyDown);
+      if (triggerRef.current?.getClientRects().length) {
+        triggerRef.current.focus();
+      }
     };
-  }, [onClose, open]);
+  }, [onClose, open, triggerRef]);
 
   const slideOffset = isRtl ? "-100%" : "100%";
 
@@ -51,6 +89,8 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
     <AnimatePresence>
       {open && (
         <motion.div
+          ref={dialogRef}
+          id="mobile-menu-dialog"
           role="dialog"
           aria-modal="true"
           aria-label={tA11y("mobileNavigation")}
@@ -61,14 +101,14 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
             duration: prefersReduced ? 0 : 0.36,
             ease: [0.22, 1, 0.36, 1],
           }}
-          className="fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto overscroll-contain bg-[var(--bg-primary)] px-6 pb-8 pt-5 md:hidden"
+          className="fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto overscroll-contain bg-[var(--bg-primary)] px-6 pb-8 pt-5 lg:hidden"
         >
           {/* Top bar */}
           <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-4">
             <Link
               href="/"
               onClick={onClose}
-              className="flex flex-col text-start"
+              className="flex min-h-11 flex-col justify-center text-start"
             >
               <span className="text-base font-semibold tracking-[0.22em] text-[var(--text-primary)] editorial-tracking">
                 {tCommon("brandShort")}
@@ -79,6 +119,7 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
             </Link>
 
             <button
+              ref={closeButtonRef}
               type="button"
               onClick={onClose}
               aria-label={tA11y("closeMenu")}
@@ -89,7 +130,7 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
           </div>
 
           {/* Primary Navigation Links */}
-          <nav aria-label={tA11y("mobileNavigation")} className="my-auto py-8">
+          <nav aria-label={tA11y("mainNavigation")} className="my-auto py-8">
             <ul className="flex flex-col divide-y divide-[var(--border-subtle)]">
               {NAV_SECTIONS.map((item, idx) => (
                 <motion.li
