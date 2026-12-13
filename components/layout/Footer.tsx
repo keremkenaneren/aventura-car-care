@@ -1,0 +1,142 @@
+"use client";
+
+import { ArrowUpRight, MessageCircle, Phone } from "lucide-react";
+import { useTranslations } from "next-intl";
+import { InstagramIcon } from "@/components/ui/Icons";
+import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
+import { ThemeSwitcher } from "@/components/ui/ThemeSwitcher";
+import { Link } from "@/i18n/navigation";
+import { BRAND, NAV_SECTIONS } from "@/lib/brand";
+
+const SERVICE_KEYS = ["ppf", "ceramic", "correction", "interior"] as const;
+
+export function Footer() {
+  const tFooter = useTranslations("Footer");
+  const tNav = useTranslations("Navigation");
+  const tServices = useTranslations("Services");
+  const tContact = useTranslations("Contact");
+  const tCommon = useTranslations("Common");
+  const year = new Date().getFullYear();
+
+  return (
+    <footer className="border-t border-[var(--border-subtle)] bg-[var(--bg-elevated)]">
+      <div className="layout-container py-14 sm:py-16">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-12 lg:gap-12">
+          {/* Brand Column */}
+          <div className="space-y-4 md:col-span-4">
+            <div>
+              <p className="text-base font-semibold tracking-[0.24em] text-[var(--text-primary)] editorial-tracking">
+                {tCommon("brandShort")}
+              </p>
+              <p className="text-[0.6875rem] uppercase tracking-[0.2em] text-[var(--text-muted)] editorial-tracking">
+                {tCommon("brandTagline")}
+              </p>
+            </div>
+            <p className="max-w-xs text-sm leading-relaxed text-[var(--text-secondary)]">
+              {tFooter("tagline")}
+            </p>
+            <div className="pt-2">
+              <p className="mb-2.5 text-xs uppercase tracking-[0.14em] text-[var(--text-muted)] editorial-tracking">
+                {tFooter("preferencesLabel")}
+              </p>
+              <div className="flex flex-wrap items-center gap-2.5">
+                <LanguageSwitcher />
+                <ThemeSwitcher showLabel />
+              </div>
+            </div>
+          </div>
+
+          {/* Navigation Column */}
+          <div className="space-y-3 md:col-span-2">
+            <h2 className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)] editorial-tracking">
+              {tFooter("navigationHeading")}
+            </h2>
+            <ul className="space-y-2.5 text-sm">
+              {NAV_SECTIONS.map((item) => (
+                <li key={item.id}>
+                  <Link
+                    href={item.href}
+                    className="text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+                  >
+                    {tNav(item.key)}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Services Column */}
+          <div className="space-y-3 md:col-span-3">
+            <h2 className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)] editorial-tracking">
+              {tFooter("servicesHeading")}
+            </h2>
+            <ul className="space-y-2.5 text-sm">
+              {SERVICE_KEYS.map((key) => (
+                <li key={key}>
+                  <Link
+                    href="/#services"
+                    className="text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+                  >
+                    {tServices(`items.${key}.title`)}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Contact Column */}
+          <div className="space-y-3 md:col-span-3">
+            <h2 className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)] editorial-tracking">
+              {tFooter("contactHeading")}
+            </h2>
+            <ul className="space-y-3 text-sm">
+              <li>
+                <a
+                  href={BRAND.phoneHref}
+                  className="inline-flex items-center gap-2.5 text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+                >
+                  <Phone className="h-4 w-4 shrink-0" strokeWidth={1.6} aria-hidden="true" />
+                  <span dir="ltr">{BRAND.phoneDisplay}</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href={BRAND.whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2.5 text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+                >
+                  <MessageCircle className="h-4 w-4 shrink-0" strokeWidth={1.6} aria-hidden="true" />
+                  <span>{tContact("whatsappLabel")}</span>
+                  <ArrowUpRight className="h-3.5 w-3.5 rtl:-scale-x-100" aria-hidden="true" />
+                </a>
+              </li>
+              <li>
+                <a
+                  href={BRAND.instagramHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2.5 text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+                >
+                  <InstagramIcon className="h-4 w-4 shrink-0" strokeWidth={1.6} />
+                  <span>{BRAND.instagramHandle}</span>
+                  <ArrowUpRight className="h-3.5 w-3.5 rtl:-scale-x-100" aria-hidden="true" />
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-[var(--border-subtle)] pt-6 text-xs text-[var(--text-muted)] sm:flex-row sm:items-center">
+          <p>{tFooter("rights", { year })}</p>
+          <a
+            href="#main-content"
+            className="text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+          >
+            {tCommon("backToTop")}
+          </a>
+        </div>
+      </div>
+    </footer>
+  );
+}

@@ -1,0 +1,85 @@
+"use client";
+
+import { useState } from "react";
+import { Menu, MessageCircle } from "lucide-react";
+import { useTranslations } from "next-intl";
+import { MobileMenu } from "@/components/layout/MobileMenu";
+import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
+import { ThemeSwitcher } from "@/components/ui/ThemeSwitcher";
+import { Link } from "@/i18n/navigation";
+import { BRAND, NAV_SECTIONS } from "@/lib/brand";
+
+export function Header() {
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const tNav = useTranslations("Navigation");
+  const tA11y = useTranslations("Accessibility");
+  const tCommon = useTranslations("Common");
+
+  return (
+    <>
+      <header className="sticky top-0 z-40 border-b border-[var(--border-subtle)] bg-[var(--bg-glass)] backdrop-blur-md">
+        <div className="layout-container flex h-[var(--header-height)] items-center justify-between gap-4">
+          {/* Brand Mark */}
+          <Link
+            href="/"
+            className="group flex flex-col text-start focus-visible:outline-offset-4"
+          >
+            <span className="text-sm font-semibold tracking-[0.24em] text-[var(--text-primary)] transition-opacity group-hover:opacity-80 sm:text-base editorial-tracking">
+              {tCommon("brandShort")}
+            </span>
+            <span className="text-[0.625rem] uppercase tracking-[0.2em] text-[var(--text-muted)] editorial-tracking">
+              {tCommon("brandTagline")}
+            </span>
+          </Link>
+
+          {/* Desktop Navigation */}
+          <nav
+            aria-label={tA11y("mainNavigation")}
+            className="hidden items-center gap-7 md:flex lg:gap-9"
+          >
+            {NAV_SECTIONS.map((item) => (
+              <Link
+                key={item.id}
+                href={item.href}
+                className="relative py-1 text-sm font-medium text-[var(--text-secondary)] transition-colors duration-200 hover:text-[var(--text-primary)]"
+              >
+                {tNav(item.key)}
+              </Link>
+            ))}
+          </nav>
+
+          {/* Desktop Controls */}
+          <div className="hidden items-center gap-2.5 md:flex">
+            <LanguageSwitcher />
+            <ThemeSwitcher />
+            <a
+              href={BRAND.whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex h-10 items-center gap-2 rounded-full bg-[var(--accent)] px-4 text-xs font-medium tracking-wide text-[var(--accent-contrast)] transition-opacity duration-200 hover:opacity-90"
+            >
+              <MessageCircle className="h-3.5 w-3.5" strokeWidth={1.8} aria-hidden="true" />
+              <span className="hidden lg:inline">{tNav("ctaWhatsApp")}</span>
+            </a>
+          </div>
+
+          {/* Mobile Controls */}
+          <div className="flex items-center gap-2 md:hidden">
+            <ThemeSwitcher />
+            <button
+              type="button"
+              onClick={() => setMobileOpen(true)}
+              aria-label={tA11y("openMenu")}
+              aria-expanded={mobileOpen}
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-[var(--border-subtle)] bg-[var(--bg-elevated)] text-[var(--text-primary)] transition-colors hover:border-[var(--border-strong)]"
+            >
+              <Menu className="h-5 w-5" strokeWidth={1.6} aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <MobileMenu open={mobileOpen} onClose={() => setMobileOpen(false)} />
+    </>
+  );
+}

@@ -1,0 +1,16 @@
+"use client";
+
+import { useTranslations } from "next-intl";
+
+export function SkipLink() {
+  const t = useTranslations("Accessibility");
+
+  return (
+    <a
+      href="#main-content"
+      className="fixed start-4 top-3 z-[100] -translate-y-24 rounded-full bg-[var(--accent)] px-4 py-2 text-xs font-medium tracking-wide text-[var(--accent-contrast)] transition-transform duration-200 focus:translate-y-0"
+    >
+      {t("skipToContent")}
+    </a>
+  );
+}

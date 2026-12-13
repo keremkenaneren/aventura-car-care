@@ -1,0 +1,202 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Surface palette: warm alabaster & architectural stone */
+  --bg-primary: #f6f4ef;
+  --bg-elevated: #ece9e1;
+  --bg-subtle: #e2ded3;
+  --bg-glass: rgba(246, 244, 239, 0.84);
+
+  /* Ink palette */
+  --text-primary: #121214;
+  --text-secondary: #484641;
+  --text-muted: #76736c;
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(18, 18, 20, 0.1);
+  --border-strong: rgba(18, 18, 20, 0.24);
+
+  /* Accent & Interactive states */
+  --accent: #181715;
+  --accent-contrast: #f6f4ef;
+  --surface-hover: rgba(18, 18, 20, 0.05);
+
+  /* Fluid Editorial Typography Scale */
+  --text-display-hero: clamp(2.75rem, 7.8vw + 0.75rem, 8.25rem);
+  --text-display-xl: clamp(2.125rem, 4.8vw + 0.75rem, 5.25rem);
+  --text-display-lg: clamp(1.625rem, 3vw + 0.65rem, 3.5rem);
+  --text-heading: clamp(1.375rem, 1.8vw + 0.5rem, 2.25rem);
+  --text-subheading: clamp(1.0625rem, 0.9vw + 0.5rem, 1.375rem);
+  --text-body-lg: clamp(1rem, 0.35vw + 0.9rem, 1.1875rem);
+  --text-body: 0.9375rem;
+  --text-caption: 0.75rem;
+
+  /* Spacing & Layout Scale */
+  --space-section: clamp(4.5rem, 9vw, 9.5rem);
+  --space-block: clamp(2.25rem, 4.5vw, 4.75rem);
+  --space-gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --header-height: 4.75rem;
+  --container-max: 86rem;
+
+  /* Radii & Motion */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.25rem;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Surface palette: deep obsidian, charcoal, warm neutral */
+  --bg-primary: #09090b;
+  --bg-elevated: #121215;
+  --bg-subtle: #1a1a1f;
+  --bg-glass: rgba(9, 9, 11, 0.8);
+
+  /* Ink palette */
+  --text-primary: #f5f3ef;
+  --text-secondary: #b5b2aa;
+  --text-muted: #7c7a73;
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(245, 243, 239, 0.1);
+  --border-strong: rgba(245, 243, 239, 0.24);
+
+  /* Accent & Interactive states */
+  --accent: #d8d1c5;
+  --accent-contrast: #09090b;
+  --surface-hover: rgba(245, 243, 239, 0.06);
+}
+
+@theme inline {
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-bg-subtle: var(--bg-subtle);
+  --color-bg-glass: var(--bg-glass);
+
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+
+  --color-accent: var(--accent);
+  --color-accent-contrast: var(--accent-contrast);
+  --color-surface-hover: var(--surface-hover);
+
+  --font-sans: var(--font-jakarta), var(--font-arabic), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-cormorant), var(--font-arabic), Georgia, serif;
+  --font-arabic: var(--font-arabic), system-ui, sans-serif;
+}
+
+/* RTL typography calibration: preserve connected Arabic letterforms without negative tracking */
+[dir="rtl"] {
+  --font-sans: var(--font-arabic), system-ui, sans-serif;
+  --font-display: var(--font-arabic), system-ui, sans-serif;
+}
+
+[dir="rtl"] body {
+  font-family: var(--font-arabic), system-ui, sans-serif;
+  letter-spacing: 0;
+}
+
+[dir="rtl"] .editorial-tracking {
+  letter-spacing: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 1rem);
+  -webkit-text-size-adjust: 100%;
+}
+
+html[data-smooth-scroll="false"] {
+  scroll-behavior: auto;
+}
+
+/* Session intro curtain visibility controlled synchronously before first paint */
+.intro-curtain {
+  display: none;
+}
+
+html[data-intro="pending"] .intro-curtain {
+  display: flex;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: 1.65;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition:
+    background-color 0.35s var(--ease-editorial),
+    color 0.35s var(--ease-editorial);
+}
+
+/* Accessible keyboard focus indicator */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Editorial typography utility classes */
+.type-display-hero {
+  font-family: var(--font-display);
+  font-size: var(--text-display-hero);
+  line-height: 0.94;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+}
+
+.type-display-xl {
+  font-family: var(--font-display);
+  font-size: var(--text-display-xl);
+  line-height: 0.98;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+
+.type-display-lg {
+  font-family: var(--font-display);
+  font-size: var(--text-display-lg);
+  line-height: 1.05;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+[dir="rtl"] .type-display-hero,
+[dir="rtl"] .type-display-xl,
+[dir="rtl"] .type-display-lg {
+  letter-spacing: 0;
+  line-height: 1.15;
+}
+
+.layout-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--space-gutter);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
