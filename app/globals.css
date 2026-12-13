@@ -187,6 +187,314 @@ body {
   padding-inline: var(--space-gutter);
 }
 
+.showcase-rail {
+  scroll-padding-inline: var(--space-gutter);
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.showcase-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.showcase-panel {
+  width: min(82vw, 68rem);
+  min-height: 31rem;
+  height: min(68svh, 44rem);
+  scroll-margin-inline: var(--space-gutter);
+}
+
+.showcase-panel--range {
+  background:
+    radial-gradient(ellipse at 68% 54%, color-mix(in srgb, var(--text-secondary) 18%, transparent), transparent 48%),
+    var(--bg-elevated);
+}
+
+.showcase-panel--mercedes {
+  background:
+    linear-gradient(155deg, transparent 40%, color-mix(in srgb, var(--accent) 10%, transparent)),
+    var(--bg-primary);
+}
+
+.showcase-panel--amg {
+  background:
+    radial-gradient(ellipse at 42% 52%, color-mix(in srgb, var(--text-primary) 12%, transparent), transparent 42%),
+    var(--bg-elevated);
+}
+
+.showcase-panel--gclass {
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--text-secondary) 8%, transparent) 1px, transparent 1px),
+    linear-gradient(var(--bg-primary), var(--bg-elevated));
+  background-size: 4rem 100%;
+}
+
+.showcase-panel--maybach {
+  background:
+    linear-gradient(150deg, color-mix(in srgb, var(--accent) 10%, transparent), transparent 52%),
+    var(--bg-elevated);
+}
+
+.showcase-panel--audi {
+  background:
+    radial-gradient(ellipse at 78% 24%, color-mix(in srgb, var(--text-primary) 13%, transparent), transparent 40%),
+    var(--bg-primary);
+}
+
+.showcase-panel--volkswagen {
+  background:
+    linear-gradient(0deg, color-mix(in srgb, var(--text-secondary) 8%, transparent), transparent 58%),
+    var(--bg-elevated);
+}
+
+.showcase-panel--skoda {
+  background:
+    linear-gradient(135deg, transparent 50%, color-mix(in srgb, var(--accent) 9%, transparent)),
+    var(--bg-primary);
+}
+
+.showcase-art {
+  position: relative;
+  display: grid;
+  height: 100%;
+  place-items: center;
+  overflow: hidden;
+  padding: clamp(1.5rem, 6vw, 5rem);
+}
+
+.vehicle-silhouette {
+  position: relative;
+  z-index: 1;
+  max-width: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 1.5rem 1.25rem color-mix(in srgb, var(--text-primary) 12%, transparent));
+}
+
+.showcase-art-glow {
+  position: absolute;
+  width: 62%;
+  aspect-ratio: 1;
+  border-radius: 9999px;
+  background: radial-gradient(circle, color-mix(in srgb, var(--text-primary) 12%, transparent), transparent 68%);
+}
+
+.showcase-art--range .vehicle-silhouette {
+  transform: translate(2%, 9%) scale(1.08);
+}
+
+.showcase-art--mercedes .vehicle-silhouette {
+  transform: translate(-2%, 4%) scale(0.94);
+}
+
+.showcase-art--amg .vehicle-silhouette {
+  transform: translate(3%, 14%) scale(1.12);
+}
+
+.showcase-art--gclass .vehicle-silhouette {
+  transform: translate(-1%, 6%) scale(0.9);
+}
+
+.showcase-art--maybach .vehicle-silhouette {
+  transform: translate(4%, 0) scale(1.02);
+}
+
+.showcase-art--audi .vehicle-silhouette {
+  transform: translate(-4%, 13%) scale(1.1);
+}
+
+.showcase-art--volkswagen .vehicle-silhouette {
+  transform: translate(1%, 9%) scale(0.96);
+}
+
+.showcase-art--skoda .vehicle-silhouette {
+  transform: translate(-3%, 5%) scale(1.05);
+}
+
+.service-item > summary::-webkit-details-marker {
+  display: none;
+}
+
+.service-item > summary::marker {
+  content: "";
+}
+
+.service-study {
+  background-color: var(--bg-primary);
+  background-image: radial-gradient(circle at center, color-mix(in srgb, var(--text-secondary) 12%, transparent), transparent 58%);
+}
+
+.service-study-mark {
+  position: absolute;
+  inset: 20% 27%;
+  display: block;
+  border: 1px solid color-mix(in srgb, var(--text-primary) 28%, transparent);
+  background: linear-gradient(145deg, color-mix(in srgb, var(--text-primary) 12%, transparent), transparent 55%);
+  box-shadow: 0 1rem 2rem color-mix(in srgb, var(--text-primary) 8%, transparent);
+  transition: transform 500ms var(--ease-editorial), border-radius 500ms var(--ease-editorial);
+}
+
+.service-item[open] .service-study-mark {
+  transform: scale(1.05) rotate(-5deg);
+}
+
+.service-study--wash {
+  background-image:
+    radial-gradient(circle at 50% 50%, transparent 0 14%, color-mix(in srgb, var(--text-primary) 12%, transparent) 14.3% 14.7%, transparent 15% 28%, color-mix(in srgb, var(--text-primary) 10%, transparent) 28.3% 28.7%, transparent 29%),
+    linear-gradient(145deg, var(--bg-primary), var(--bg-subtle));
+}
+
+.service-study--wash .service-study-mark {
+  inset: 32% 38%;
+  border-radius: 9999px;
+}
+
+.service-study--correction {
+  background-image:
+    repeating-linear-gradient(165deg, transparent 0 1.1rem, color-mix(in srgb, var(--text-primary) 8%, transparent) 1.12rem 1.17rem),
+    linear-gradient(145deg, var(--bg-subtle), var(--bg-primary));
+}
+
+.service-study--correction .service-study-mark {
+  inset: 42% 12%;
+  border-inline: 0;
+  border-block-start: 2px solid color-mix(in srgb, var(--text-primary) 42%, transparent);
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--text-primary) 12%, transparent), transparent);
+}
+
+.service-study--detailing {
+  background-image:
+    repeating-linear-gradient(45deg, color-mix(in srgb, var(--text-primary) 7%, transparent) 0 1px, transparent 1px 9px),
+    repeating-linear-gradient(-45deg, color-mix(in srgb, var(--text-primary) 6%, transparent) 0 1px, transparent 1px 9px),
+    var(--bg-primary);
+}
+
+.service-study--detailing .service-study-mark {
+  inset: 18% 33%;
+  border-radius: 48% 48% 8% 8%;
+}
+
+.service-study--ceramic {
+  background-image:
+    linear-gradient(135deg, transparent 49.5%, color-mix(in srgb, var(--text-primary) 12%, transparent) 50%, transparent 50.5%),
+    linear-gradient(45deg, transparent 49.5%, color-mix(in srgb, var(--text-primary) 12%, transparent) 50%, transparent 50.5%),
+    linear-gradient(145deg, var(--bg-primary), var(--bg-subtle));
+  background-size: 3.5rem 3.5rem, 3.5rem 3.5rem, auto;
+}
+
+.service-study--ceramic .service-study-mark {
+  inset: 25% 35%;
+  transform: rotate(45deg);
+}
+
+.service-item[open] .service-study--ceramic .service-study-mark {
+  transform: scale(1.05) rotate(55deg);
+}
+
+.service-study--ppf {
+  background-image: linear-gradient(135deg, var(--bg-primary), var(--bg-subtle));
+}
+
+.service-study--ppf .service-study-mark {
+  inset: 19% 23%;
+  transform: skewY(-12deg);
+  box-shadow: 0.8rem 0.8rem 0 color-mix(in srgb, var(--text-primary) 8%, transparent), 1.6rem 1.6rem 0 color-mix(in srgb, var(--text-primary) 5%, transparent);
+}
+
+.service-item[open] .service-study--ppf .service-study-mark {
+  transform: skewY(-12deg) translate(-0.25rem, -0.25rem);
+}
+
+.detail-surface-inner {
+  position: absolute;
+  inset: -8% 0;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 52% 42%, color-mix(in srgb, var(--text-primary) 19%, transparent), transparent 34%),
+    linear-gradient(130deg, var(--bg-subtle), var(--bg-primary) 48%, var(--bg-elevated));
+}
+
+.detail-surface-ring {
+  position: absolute;
+  inset-block: 14%;
+  inset-inline: -20%;
+  display: block;
+  border: 1px solid color-mix(in srgb, var(--text-primary) 15%, transparent);
+  border-radius: 50%;
+  transform: rotate(-24deg);
+}
+
+.detail-surface-ring--two {
+  inset-block: 24%;
+  transform: rotate(18deg);
+  border-color: color-mix(in srgb, var(--text-primary) 9%, transparent);
+}
+
+.detail-surface-highlight {
+  position: absolute;
+  inset-block: -40%;
+  inset-inline-start: 42%;
+  width: 18%;
+  display: block;
+  transform: rotate(24deg);
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--text-primary) 17%, transparent), transparent);
+  filter: blur(1rem);
+}
+
+.detail-surface-grid {
+  position: absolute;
+  inset: 0;
+  display: block;
+  opacity: 0.3;
+  background-image: linear-gradient(var(--border-subtle) 1px, transparent 1px), linear-gradient(90deg, var(--border-subtle) 1px, transparent 1px);
+  background-size: 4rem 4rem;
+  mask-image: radial-gradient(ellipse at center, black, transparent 76%);
+}
+
+@media (max-width: 767px) {
+  .showcase-panel {
+    width: min(86vw, 31rem);
+    min-height: 28rem;
+    height: 70svh;
+    max-height: 38rem;
+  }
+
+  .showcase-art {
+    padding: 1.25rem;
+  }
+
+  .showcase-art--range .vehicle-silhouette {
+    transform: translate(3%, 13%) scale(1.18);
+  }
+
+  .showcase-art--mercedes .vehicle-silhouette {
+    transform: translate(-4%, 9%) scale(1.08);
+  }
+
+  .showcase-art--amg .vehicle-silhouette {
+    transform: translate(4%, 17%) scale(1.2);
+  }
+
+  .showcase-art--gclass .vehicle-silhouette {
+    transform: translate(-2%, 8%) scale(1.04);
+  }
+
+  .showcase-art--maybach .vehicle-silhouette {
+    transform: translate(4%, 7%) scale(1.13);
+  }
+
+  .showcase-art--audi .vehicle-silhouette {
+    transform: translate(-3%, 15%) scale(1.18);
+  }
+
+  .showcase-art--volkswagen .vehicle-silhouette {
+    transform: translate(1%, 12%) scale(1.08);
+  }
+
+  .showcase-art--skoda .vehicle-silhouette {
+    transform: translate(-4%, 9%) scale(1.16);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

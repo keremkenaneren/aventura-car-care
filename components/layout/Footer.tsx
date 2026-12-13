@@ -8,7 +8,7 @@ import { ThemeSwitcher } from "@/components/ui/ThemeSwitcher";
 import { Link } from "@/i18n/navigation";
 import { BRAND, NAV_SECTIONS } from "@/lib/brand";
 
-const SERVICE_KEYS = ["ppf", "ceramic", "correction", "interior"] as const;
+const SERVICE_KEYS = ["wash", "correction", "detailing", "ceramic", "ppf"] as const;
 
 export function Footer() {
   const tFooter = useTranslations("Footer");

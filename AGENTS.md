@@ -67,8 +67,8 @@ Next.js (App Router), TypeScript (strict), Tailwind CSS, GSAP + ScrollTrigger, F
 | 1 | Architecture and design system | done |
 | 2 | Layout, navigation, i18n, theme | done |
 | 3 | Cinematic hero and animation system | done |
-| 4a | Brand Experience + Automotive Showcase | next |
-| 4b | Services section + Detailing Experience | pending |
+| 4a | Brand Experience + Automotive Showcase | done |
+| 4b | Services section + Detailing Experience | done |
 | 5 | Contact, location, footer | pending |
 | 6 | Responsive optimization and performance | pending |
 | 7 | Accessibility, SEO, testing, Vercel readiness | pending |
@@ -83,6 +83,7 @@ Update this table when a phase is finished.
 - Design tokens: `app/globals.css` (Tailwind CSS v4 `@theme inline` tokens and CSS variables)
 - Messages: `messages/tr.json`, `messages/en.json`, `messages/ar.json`
 - Components: `components/layout/`, `components/providers/`, `components/motion/`, `components/sections/`, `components/ui/`
+- Phase 4 sections: `components/sections/BrandExperienceSection.tsx`, `AutomotiveShowcaseSection.tsx`, `ServicesSection.tsx`, `DetailingExperienceSection.tsx`
 - Hero and preloader: `components/sections/HeroSection.tsx`, `components/sections/IntroPreloader.tsx`, `lib/intro.ts`
 
 ## 8. Definition of done for any phase
