@@ -71,7 +71,7 @@ Next.js (App Router), TypeScript (strict), Tailwind CSS, GSAP + ScrollTrigger, F
 | 4b | Services section + Detailing Experience | done |
 | 5 | Contact, location, footer | done |
 | 6 | Responsive optimization and performance | done |
-| 7 | Accessibility, SEO, testing, Vercel readiness | pending |
+| 7 | Accessibility, SEO, testing, Vercel readiness | done |
 
 Update this table when a phase is finished.
 
@@ -95,3 +95,21 @@ Update this table when a phase is finished.
 5. New placeholder images are listed in the README.
 6. Changes committed; status table updated.
 7. Final message to the user: what was done, what was NOT done, what the next phase needs. Then stop.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->

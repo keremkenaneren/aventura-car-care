@@ -7,6 +7,7 @@ export function BrandExperienceSection() {
   return (
     <section
       id="craft"
+      aria-labelledby="craft-heading"
       className="relative overflow-hidden border-y border-[var(--border-subtle)] bg-[var(--bg-elevated)] py-[var(--space-section)]"
     >
       <div className="layout-container">
@@ -16,7 +17,7 @@ export function BrandExperienceSection() {
               {t("eyebrow")}
             </p>
             <TextReveal triggerOnScroll>
-              <h2 className="type-display-xl max-w-5xl text-[var(--text-primary)]">
+              <h2 id="craft-heading" className="type-display-xl max-w-5xl text-[var(--text-primary)]">
                 {t("heading")}
               </h2>
             </TextReveal>

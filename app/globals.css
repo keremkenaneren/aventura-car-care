@@ -13,7 +13,7 @@
   /* Ink palette */
   --text-primary: #121214;
   --text-secondary: #484641;
-  --text-muted: #76736c;
+  --text-muted: #6b6861;
 
   /* Borders & Hairlines */
   --border-subtle: rgba(18, 18, 20, 0.1);
@@ -60,7 +60,7 @@
   /* Ink palette */
   --text-primary: #f5f3ef;
   --text-secondary: #b5b2aa;
-  --text-muted: #7c7a73;
+  --text-muted: #828078;
 
   /* Borders & Hairlines */
   --border-subtle: rgba(245, 243, 239, 0.1);

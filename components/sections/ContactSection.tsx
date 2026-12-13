@@ -15,6 +15,7 @@ export function ContactSection() {
   return (
     <section
       id="contact"
+      aria-labelledby="contact-heading"
       className="relative overflow-hidden border-t border-[var(--border-subtle)] bg-[var(--bg-elevated)] py-[var(--space-section)]"
     >
       <div aria-hidden="true" className="contact-orbit contact-orbit--one" />
@@ -26,7 +27,7 @@ export function ContactSection() {
             <p className="mb-5 text-xs font-medium uppercase tracking-[0.2em] text-[var(--text-muted)] editorial-tracking">
               {t("eyebrow")}
             </p>
-            <h2 className="type-display-xl max-w-4xl text-[var(--text-primary)]">
+            <h2 id="contact-heading" className="type-display-xl max-w-4xl text-[var(--text-primary)]">
               {t("heading")}
             </h2>
             <p className="mt-5 max-w-xl text-sm leading-relaxed text-[var(--text-secondary)] sm:text-base">

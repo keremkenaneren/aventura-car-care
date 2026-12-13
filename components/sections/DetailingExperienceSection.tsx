@@ -8,7 +8,11 @@ export function DetailingExperienceSection() {
   const t = useTranslations("Process");
 
   return (
-    <section id="process" className="py-[var(--space-section)]">
+    <section
+      id="process"
+      aria-labelledby="process-heading"
+      className="py-[var(--space-section)]"
+    >
       <div className="layout-container">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
@@ -16,7 +20,7 @@ export function DetailingExperienceSection() {
               {t("eyebrow")}
             </p>
             <TextReveal triggerOnScroll>
-              <h2 className="type-display-xl max-w-5xl text-[var(--text-primary)]">{t("heading")}</h2>
+              <h2 id="process-heading" className="type-display-xl max-w-5xl text-[var(--text-primary)]">{t("heading")}</h2>
             </TextReveal>
           </div>
           <p className="max-w-sm text-sm leading-relaxed text-[var(--text-secondary)] lg:col-span-4 lg:justify-self-end">

@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { Menu, MessageCircle } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
@@ -16,9 +16,11 @@ const MobileMenu = dynamic(() =>
 export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileMenuLoaded, setMobileMenuLoaded] = useState(false);
+  const menuTriggerRef = useRef<HTMLButtonElement>(null);
   const tNav = useTranslations("Navigation");
   const tA11y = useTranslations("Accessibility");
   const tCommon = useTranslations("Common");
+  const closeMobileMenu = useCallback(() => setMobileOpen(false), []);
 
   useEffect(() => {
     const desktopViewport = window.matchMedia("(min-width: 64rem)");
@@ -83,6 +85,7 @@ export function Header() {
           <div className="flex items-center gap-2 lg:hidden">
             <ThemeSwitcher />
             <button
+              ref={menuTriggerRef}
               type="button"
               onClick={() => {
                 setMobileMenuLoaded(true);
@@ -99,7 +102,11 @@ export function Header() {
       </header>
 
       {mobileMenuLoaded && (
-        <MobileMenu open={mobileOpen} onClose={() => setMobileOpen(false)} />
+        <MobileMenu
+          open={mobileOpen}
+          onClose={closeMobileMenu}
+          triggerRef={menuTriggerRef}
+        />
       )}
     </>
   );
