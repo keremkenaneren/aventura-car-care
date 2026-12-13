@@ -21,9 +21,9 @@ export async function Footer() {
   return (
     <footer className="border-t border-[var(--border-subtle)] bg-[var(--bg-elevated)]">
       <div className="layout-container py-14 sm:py-16">
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-12 lg:gap-12">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12 lg:gap-12">
           {/* Brand Column */}
-          <div className="space-y-4 md:col-span-4">
+          <div className="space-y-4 md:col-span-1 lg:col-span-4">
             <div>
               <p className="text-base font-semibold tracking-[0.24em] text-[var(--text-primary)] editorial-tracking">
                 {tCommon("brandShort")}
@@ -47,7 +47,7 @@ export async function Footer() {
           </div>
 
           {/* Navigation Column */}
-          <div className="space-y-3 md:col-span-2">
+          <div className="space-y-3 md:col-span-1 lg:col-span-2">
             <h2 className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)] editorial-tracking">
               {tFooter("navigationHeading")}
             </h2>
@@ -56,7 +56,7 @@ export async function Footer() {
                 <li key={item.id}>
                   <Link
                     href={item.href}
-                    className="text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+                    className="inline-flex min-h-11 min-w-11 items-center text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
                   >
                     {tNav(item.key)}
                   </Link>
@@ -66,7 +66,7 @@ export async function Footer() {
           </div>
 
           {/* Services Column */}
-          <div className="space-y-3 md:col-span-3">
+          <div className="space-y-3 md:col-span-1 lg:col-span-3">
             <h2 className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)] editorial-tracking">
               {tFooter("servicesHeading")}
             </h2>
@@ -75,7 +75,7 @@ export async function Footer() {
                 <li key={key}>
                   <Link
                     href="/#services"
-                    className="text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+                    className="inline-flex min-h-11 min-w-11 items-center text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
                   >
                     {tServices(`items.${key}.title`)}
                   </Link>
@@ -85,7 +85,7 @@ export async function Footer() {
           </div>
 
           {/* Contact Column */}
-          <div className="space-y-3 md:col-span-3">
+          <div className="space-y-3 md:col-span-1 lg:col-span-3">
             <h2 className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)] editorial-tracking">
               {tFooter("contactHeading")}
             </h2>
@@ -93,7 +93,7 @@ export async function Footer() {
               <li>
                 <a
                   href={BRAND.phoneHref}
-                  className="inline-flex items-center gap-2.5 text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+                  className="inline-flex min-h-11 items-center gap-2.5 text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
                 >
                   <Phone className="h-4 w-4 shrink-0" strokeWidth={1.6} aria-hidden="true" />
                   <span dir="ltr">{BRAND.phoneDisplay}</span>
@@ -104,7 +104,7 @@ export async function Footer() {
                   href={BRAND.whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2.5 text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+                  className="inline-flex min-h-11 items-center gap-2.5 text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
                 >
                   <MessageCircle className="h-4 w-4 shrink-0" strokeWidth={1.6} aria-hidden="true" />
                   <span>{tContact("whatsappLabel")}</span>
@@ -116,7 +116,7 @@ export async function Footer() {
                   href={BRAND.instagramHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2.5 text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+                  className="inline-flex min-h-11 items-center gap-2.5 text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
                 >
                   <InstagramIcon className="h-4 w-4 shrink-0" strokeWidth={1.6} />
                   <span>{BRAND.instagramHandle}</span>
@@ -128,7 +128,7 @@ export async function Footer() {
                   href={BRAND.mapsHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-start gap-2.5 text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+                  className="group flex min-h-11 items-start gap-2.5 text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
                 >
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0" strokeWidth={1.6} aria-hidden="true" />
                   <span>
@@ -153,7 +153,7 @@ export async function Footer() {
           </p>
           <a
             href="#main-content"
-            className="footer-top-link text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
+            className="footer-top-link inline-flex min-h-11 items-center text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)]"
           >
             {tCommon("backToTop")}
           </a>

@@ -256,8 +256,8 @@ export function HeroSection() {
         <div className="mt-10 flex items-center justify-between border-t border-[var(--border-subtle)] pt-5 sm:mt-14">
           <a
             ref={scrollCueRef}
-            href="#services"
-            className="group inline-flex items-center gap-2.5 text-xs font-medium uppercase tracking-[0.18em] text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)] editorial-tracking"
+            href="#craft"
+            className="group inline-flex min-h-11 items-center gap-2.5 text-xs font-medium uppercase tracking-[0.18em] text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)] editorial-tracking"
           >
             <ArrowDown
               className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-y-0.5"

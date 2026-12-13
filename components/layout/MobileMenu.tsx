@@ -61,14 +61,14 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
             duration: prefersReduced ? 0 : 0.36,
             ease: [0.22, 1, 0.36, 1],
           }}
-          className="fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto overscroll-contain bg-[var(--bg-primary)] px-6 pb-8 pt-5 md:hidden"
+          className="fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto overscroll-contain bg-[var(--bg-primary)] px-6 pb-8 pt-5 lg:hidden"
         >
           {/* Top bar */}
           <div className="flex items-center justify-between border-b border-[var(--border-subtle)] pb-4">
             <Link
               href="/"
               onClick={onClose}
-              className="flex flex-col text-start"
+              className="flex min-h-11 flex-col justify-center text-start"
             >
               <span className="text-base font-semibold tracking-[0.22em] text-[var(--text-primary)] editorial-tracking">
                 {tCommon("brandShort")}

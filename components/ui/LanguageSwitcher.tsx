@@ -40,7 +40,7 @@ export function LanguageSwitcher({ onSelect }: LanguageSwitcherProps) {
     <div
       role="group"
       aria-label={t("languageSwitcher")}
-      className="inline-flex h-10 items-center rounded-full border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-1"
+      className="inline-flex h-14 items-center rounded-full border border-[var(--border-subtle)] bg-[var(--bg-elevated)] p-1"
     >
       {LOCALES.map((locale) => {
         const active = locale === currentLocale;
@@ -54,7 +54,7 @@ export function LanguageSwitcher({ onSelect }: LanguageSwitcherProps) {
             aria-current={active ? "true" : undefined}
             aria-label={meta.native}
             lang={locale}
-            className={`relative inline-flex h-8 min-w-[2.25rem] items-center justify-center rounded-full px-2.5 text-xs font-medium tracking-wider transition-colors duration-200 ${
+            className={`relative inline-flex h-11 min-w-11 items-center justify-center rounded-full px-2.5 text-xs font-medium tracking-wider transition-colors duration-200 ${
               active
                 ? "bg-[var(--accent)] text-[var(--accent-contrast)]"
                 : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"

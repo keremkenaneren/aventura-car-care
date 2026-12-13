@@ -70,7 +70,7 @@ Next.js (App Router), TypeScript (strict), Tailwind CSS, GSAP + ScrollTrigger, F
 | 4a | Brand Experience + Automotive Showcase | done |
 | 4b | Services section + Detailing Experience | done |
 | 5 | Contact, location, footer | done |
-| 6 | Responsive optimization and performance | in progress — 6b complete |
+| 6 | Responsive optimization and performance | done |
 | 7 | Accessibility, SEO, testing, Vercel readiness | pending |
 
 Update this table when a phase is finished.

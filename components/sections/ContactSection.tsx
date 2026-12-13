@@ -85,7 +85,7 @@ export function ContactSection() {
             <a
               href={BRAND.mapsHref}
               {...externalLinkProps}
-              className="contact-text-link inline-flex items-center gap-2 text-sm text-[var(--text-primary)]"
+              className="contact-text-link inline-flex min-h-11 items-center gap-2 text-sm text-[var(--text-primary)]"
             >
               {t("mapsLabel")}
               <ArrowUpRight className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
@@ -93,7 +93,7 @@ export function ContactSection() {
             <a
               href={BRAND.instagramHref}
               {...externalLinkProps}
-              className="contact-text-link inline-flex items-center gap-2 text-sm text-[var(--text-secondary)]"
+              className="contact-text-link inline-flex min-h-11 items-center gap-2 text-sm text-[var(--text-secondary)]"
             >
               <InstagramIcon className="h-4 w-4" strokeWidth={1.6} />
               <span dir="ltr">{BRAND.instagramHandle}</span>

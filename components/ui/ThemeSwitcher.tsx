@@ -23,7 +23,7 @@ export function ThemeSwitcher({ showLabel = false }: ThemeSwitcherProps) {
       aria-label={label}
       aria-pressed={mounted ? isDark : undefined}
       title={label}
-      className="group relative inline-flex h-10 items-center gap-2 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 text-xs font-medium text-[var(--text-primary)] transition-colors duration-200 hover:border-[var(--border-strong)] hover:bg-[var(--surface-hover)]"
+      className="group relative inline-flex h-11 min-w-11 items-center justify-center gap-2 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3 text-xs font-medium text-[var(--text-primary)] transition-colors duration-200 hover:border-[var(--border-strong)] hover:bg-[var(--surface-hover)]"
     >
       <span className="relative flex h-4 w-4 items-center justify-center overflow-hidden">
         {!mounted ? (
