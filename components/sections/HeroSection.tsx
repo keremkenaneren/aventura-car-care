@@ -155,7 +155,8 @@ export function HeroSection() {
   return (
     <section
       ref={sectionRef}
-      className="relative isolate flex min-h-[calc(100svh-var(--header-height))] items-end overflow-hidden bg-[var(--bg-primary)] py-12 sm:items-center sm:py-20"
+      aria-labelledby="hero-heading"
+      className="relative isolate flex min-h-[calc(100svh-var(--header-height))] items-end overflow-hidden bg-[var(--bg-primary)] pt-12 pb-20 sm:items-center sm:py-20"
     >
       {/* Background Studio Visual (Replaceable Placeholder — see README.md) */}
       <div
@@ -204,7 +205,7 @@ export function HeroSection() {
             </p>
           </div>
 
-          <h1 className="type-display-hero text-[var(--text-primary)]">
+          <h1 id="hero-heading" className="type-display-hero text-[var(--text-primary)]">
             <span className="block overflow-hidden pb-1">
               <span ref={line1Ref} className="block">
                 {tHero("titleLine1")}
@@ -256,8 +257,8 @@ export function HeroSection() {
         <div className="mt-10 flex items-center justify-between border-t border-[var(--border-subtle)] pt-5 sm:mt-14">
           <a
             ref={scrollCueRef}
-            href="#services"
-            className="group inline-flex items-center gap-2.5 text-xs font-medium uppercase tracking-[0.18em] text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)] editorial-tracking"
+            href="#craft"
+            className="group inline-flex min-h-11 items-center gap-2.5 text-xs font-medium uppercase tracking-[0.18em] text-[var(--text-secondary)] transition-colors hover:text-[var(--text-primary)] editorial-tracking"
           >
             <ArrowDown
               className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-y-0.5"

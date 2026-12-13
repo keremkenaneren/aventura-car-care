@@ -4,6 +4,7 @@ import {
   IBM_Plex_Sans_Arabic,
   Plus_Jakarta_Sans,
 } from "next/font/google";
+import Script from "next/script";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
@@ -23,7 +24,9 @@ import {
   type AppLocale,
 } from "@/i18n/routing";
 import { INTRO_INIT_SCRIPT } from "@/lib/intro";
+import { BRAND } from "@/lib/brand";
 import { THEME_INIT_SCRIPT } from "@/lib/theme";
+import { getSiteUrl } from "@/lib/site";
 
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin", "latin-ext"],
@@ -76,16 +79,23 @@ export async function generateMetadata({
     return {};
   }
 
-  const t = await getTranslations({ locale, namespace: "Metadata" });
+  const [t, tHero] = await Promise.all([
+    getTranslations({ locale, namespace: "Metadata" }),
+    getTranslations({ locale, namespace: "Hero" }),
+  ]);
+  const siteUrl = getSiteUrl();
+  const localizedPath = locale === "tr" ? "/" : `/${locale}`;
+  const imageAlt = tHero("imageAlt");
 
   return {
+    metadataBase: siteUrl,
     title: {
       default: t("title"),
       template: `%s | ${t("siteName")}`,
     },
     description: t("description"),
     alternates: {
-      canonical: locale === "tr" ? "/" : `/${locale}`,
+      canonical: localizedPath,
       languages: {
         tr: "/",
         en: "/en",
@@ -98,8 +108,20 @@ export async function generateMetadata({
       description: t("description"),
       siteName: t("siteName"),
       locale: OG_LOCALES[locale],
+      alternateLocale: LOCALES.filter((item) => item !== locale).map(
+        (item) => OG_LOCALES[item],
+      ),
       type: "website",
+      url: localizedPath,
+      images: [{ url: "/images/hero-placeholder.jpg", alt: imageAlt }],
     },
+    twitter: {
+      card: "summary_large_image",
+      title: t("title"),
+      description: t("description"),
+      images: [{ url: "/images/hero-placeholder.jpg", alt: imageAlt }],
+    },
+    robots: { index: true, follow: true },
   };
 }
 
@@ -122,17 +144,53 @@ export default async function LocaleLayout({
     locale === "ar"
       ? ibmPlexArabic.variable
       : `${plusJakarta.variable} ${cormorant.variable}`;
+  const siteUrl = getSiteUrl();
+  const localizedPath = locale === "tr" ? "/" : `/${locale}`;
+  const localBusinessJsonLd = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "AutomotiveBusiness",
+    "@id": new URL("/#business", siteUrl).toString(),
+    name: BRAND.fullName,
+    url: new URL(localizedPath, siteUrl).toString(),
+    image: new URL("/images/hero-placeholder.jpg", siteUrl).toString(),
+    telephone: BRAND.phoneDisplay,
+    sameAs: [BRAND.instagramHref],
+    hasMap: BRAND.mapsHref,
+    contactPoint: {
+      "@type": "ContactPoint",
+      telephone: BRAND.phoneDisplay,
+      contactType: "customer service",
+      url: BRAND.whatsappHref,
+    },
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Olimpiyat Bulvarı, İsak Paşa Caddesi No:7",
+      addressLocality: "Başakşehir",
+      addressRegion: "İstanbul",
+      postalCode: "34494",
+      addressCountry: "TR",
+    },
+  }).replace(/</g, "\\u003c");
 
   return (
     <html
       lang={locale}
       dir={dir}
+      data-scroll-behavior="smooth"
       suppressHydrationWarning
       className={fontClassName}
     >
       <head>
-        <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
-        <script dangerouslySetInnerHTML={{ __html: INTRO_INIT_SCRIPT }} />
+        <Script id="theme-init" strategy="beforeInteractive">
+          {THEME_INIT_SCRIPT}
+        </Script>
+        <Script id="intro-init" strategy="beforeInteractive">
+          {INTRO_INIT_SCRIPT}
+        </Script>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: localBusinessJsonLd }}
+        />
       </head>
       <body className="flex min-h-dvh flex-col overflow-x-clip bg-[var(--bg-primary)] text-[var(--text-primary)] antialiased">
         <NextIntlClientProvider locale={locale} messages={messages}>

@@ -8,7 +8,11 @@ export function ServicesSection() {
   const t = useTranslations("Services");
 
   return (
-    <section id="services" className="border-y border-[var(--border-subtle)] bg-[var(--bg-elevated)] py-[var(--space-section)]">
+    <section
+      id="services"
+      aria-labelledby="services-heading"
+      className="border-y border-[var(--border-subtle)] bg-[var(--bg-elevated)] py-[var(--space-section)]"
+    >
       <div className="layout-container">
         <div className="mb-12 grid gap-6 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
@@ -16,7 +20,7 @@ export function ServicesSection() {
               {t("eyebrow")}
             </p>
             <TextReveal triggerOnScroll>
-              <h2 className="type-display-xl text-[var(--text-primary)]">{t("heading")}</h2>
+              <h2 id="services-heading" className="type-display-xl text-[var(--text-primary)]">{t("heading")}</h2>
             </TextReveal>
           </div>
           <p className="max-w-md text-sm leading-relaxed text-[var(--text-secondary)] sm:text-base lg:col-span-5 lg:justify-self-end">
@@ -31,9 +35,9 @@ export function ServicesSection() {
                 <span className="text-xs tracking-[0.16em] text-[var(--text-muted)]" dir="ltr">
                   0{index + 1}
                 </span>
-                <span className="font-display text-2xl font-medium leading-tight text-[var(--text-primary)] transition-transform duration-300 group-hover:translate-x-1 group-open:translate-x-1 rtl:group-hover:-translate-x-1 rtl:group-open:-translate-x-1 sm:text-4xl">
+                <h3 className="font-display text-2xl font-medium leading-tight text-[var(--text-primary)] transition-transform duration-300 group-hover:translate-x-1 group-open:translate-x-1 rtl:group-hover:-translate-x-1 rtl:group-open:-translate-x-1 sm:text-4xl">
                   {t(`items.${key}.title`)}
-                </span>
+                </h3>
                 <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border-subtle)] text-[var(--text-secondary)] transition-transform duration-300 group-open:rotate-45">
                   <Plus className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
                 </span>

@@ -72,13 +72,17 @@ export function AutomotiveShowcaseSection() {
   const Arrow = locale === "ar" ? ArrowDownLeft : ArrowDownRight;
 
   return (
-    <section id="showcase" className="overflow-hidden py-[var(--space-section)]">
+    <section
+      id="showcase"
+      aria-labelledby="showcase-heading"
+      className="overflow-hidden py-[var(--space-section)]"
+    >
       <div className="layout-container mb-10 flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <p className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-[var(--text-muted)] editorial-tracking">
             {t("eyebrow")}
           </p>
-          <h2 className="type-display-xl text-[var(--text-primary)]">{t("heading")}</h2>
+          <h2 id="showcase-heading" className="type-display-xl text-[var(--text-primary)]">{t("heading")}</h2>
         </div>
         <p className="inline-flex items-center gap-2 text-xs text-[var(--text-muted)] sm:pb-2">
           <Arrow className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
@@ -86,6 +90,7 @@ export function AutomotiveShowcaseSection() {
         </p>
       </div>
 
+      {/* eslint-disable jsx-a11y/no-noninteractive-tabindex -- keyboard focus enables native rail scrolling */}
       <div
         role="region"
         aria-label={t("railLabel")}
@@ -129,6 +134,7 @@ export function AutomotiveShowcaseSection() {
           </article>
         ))}
       </div>
+      {/* eslint-enable jsx-a11y/no-noninteractive-tabindex */}
     </section>
   );
 }

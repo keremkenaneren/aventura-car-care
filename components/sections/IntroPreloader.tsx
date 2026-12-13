@@ -123,7 +123,7 @@ export function IntroPreloader() {
         <button
           type="button"
           onClick={handleSkip}
-          className="rounded-full border border-white/20 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.18em] text-[#f5f3ef]/80 transition-colors hover:border-white/50 hover:text-white editorial-tracking"
+          className="inline-flex min-h-11 items-center rounded-full border border-white/20 px-4 py-1.5 text-xs font-medium uppercase tracking-[0.18em] text-[#f5f3ef]/80 transition-colors hover:border-white/50 hover:text-white editorial-tracking"
         >
           {tIntro("skip")}
         </button>

@@ -15,6 +15,7 @@ export function ContactSection() {
   return (
     <section
       id="contact"
+      aria-labelledby="contact-heading"
       className="relative overflow-hidden border-t border-[var(--border-subtle)] bg-[var(--bg-elevated)] py-[var(--space-section)]"
     >
       <div aria-hidden="true" className="contact-orbit contact-orbit--one" />
@@ -26,7 +27,7 @@ export function ContactSection() {
             <p className="mb-5 text-xs font-medium uppercase tracking-[0.2em] text-[var(--text-muted)] editorial-tracking">
               {t("eyebrow")}
             </p>
-            <h2 className="type-display-xl max-w-4xl text-[var(--text-primary)]">
+            <h2 id="contact-heading" className="type-display-xl max-w-4xl text-[var(--text-primary)]">
               {t("heading")}
             </h2>
             <p className="mt-5 max-w-xl text-sm leading-relaxed text-[var(--text-secondary)] sm:text-base">
@@ -85,7 +86,7 @@ export function ContactSection() {
             <a
               href={BRAND.mapsHref}
               {...externalLinkProps}
-              className="contact-text-link inline-flex items-center gap-2 text-sm text-[var(--text-primary)]"
+              className="contact-text-link inline-flex min-h-11 items-center gap-2 text-sm text-[var(--text-primary)]"
             >
               {t("mapsLabel")}
               <ArrowUpRight className="h-4 w-4 rtl:-scale-x-100" aria-hidden="true" />
@@ -93,7 +94,7 @@ export function ContactSection() {
             <a
               href={BRAND.instagramHref}
               {...externalLinkProps}
-              className="contact-text-link inline-flex items-center gap-2 text-sm text-[var(--text-secondary)]"
+              className="contact-text-link inline-flex min-h-11 items-center gap-2 text-sm text-[var(--text-secondary)]"
             >
               <InstagramIcon className="h-4 w-4" strokeWidth={1.6} />
               <span dir="ltr">{BRAND.instagramHandle}</span>
