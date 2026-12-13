@@ -133,12 +133,16 @@
     }
   },
   "Contact": {
-    "eyebrow": "Direct Contact",
-    "heading": "Connect With Our Studio",
-    "description": "Reach out directly by phone, WhatsApp, or Instagram to discuss protection options and care plans tailored to your vehicle.",
+    "eyebrow": "Istanbul · Başakşehir",
+    "heading": "Good care begins with a direct conversation.",
+    "description": "Call or message us on WhatsApp to talk through the right care for your vehicle. Appointments are made by phone or WhatsApp only.",
     "phoneLabel": "Phone",
     "whatsappLabel": "WhatsApp",
     "instagramLabel": "Instagram",
+    "mapsLabel": "Get directions on Google Maps",
+    "addressLabel": "Visit the studio",
+    "address": "Olimpiyat Bulvarı, İsak Paşa Caddesi No:7, Başakşehir, İstanbul, Turkey 34494",
+    "mobileActionsLabel": "Quick contact",
     "whatsappHint": "Direct inquiries & photo sharing",
     "instagramHint": "Recent studio finishes & updates"
   },
@@ -148,6 +152,7 @@
     "servicesHeading": "Services",
     "contactHeading": "Contact",
     "rights": "© {year} AVENTURA PREMIUM CAR CARE. All rights reserved.",
+    "developerCredit": "Designed & Developed by Kerem Kenan Eren",
     "preferencesLabel": "Appearance & Language"
   }
 }

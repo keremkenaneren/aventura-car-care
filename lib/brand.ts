@@ -5,6 +5,7 @@ export const BRAND = {
   phoneHref: "tel:+905400094444",
   whatsappHref: "https://wa.me/905400094444",
   instagramHref: "https://www.instagram.com/aventuracar/",
+  mapsHref: "https://share.google/sIk8JAAISSseAEWeO",
   instagramHandle: "@aventuracar",
 } as const;
 

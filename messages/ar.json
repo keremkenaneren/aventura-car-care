@@ -133,12 +133,16 @@
     }
   },
   "Contact": {
-    "eyebrow": "التواصل المباشر",
-    "heading": "تواصل مع الاستوديو مباشرة",
-    "description": "تواصل معنا عبر الهاتف أو واتساب أو إنستغرام لمناقشة خيارات الحماية والعناية المناسبة لسيارتك.",
+    "eyebrow": "إسطنبول · باشاك شهير",
+    "heading": "العناية الجيدة تبدأ بحوار مباشر.",
+    "description": "اتصل بنا أو راسلنا عبر واتساب لمناقشة العناية المناسبة لسيارتك. تُحجز المواعيد عبر الهاتف أو واتساب فقط.",
     "phoneLabel": "الهاتف",
     "whatsappLabel": "واتساب",
     "instagramLabel": "إنستغرام",
+    "mapsLabel": "الاتجاهات على خرائط Google",
+    "addressLabel": "زر الاستوديو",
+    "address": "Olimpiyat Bulvarı, İsak Paşa Caddesi No:7, Başakşehir, İstanbul, Turkey 34494",
+    "mobileActionsLabel": "تواصل سريع",
     "whatsappHint": "استفسارات مباشرة ومشاركة الصور",
     "instagramHint": "أحدث الأعمال ولقطات الاستوديو"
   },
@@ -148,6 +152,7 @@
     "servicesHeading": "الخدمات",
     "contactHeading": "التواصل",
     "rights": "© {year} AVENTURA PREMIUM CAR CARE. جميع الحقوق محفوظة.",
+    "developerCredit": "Designed & Developed by Kerem Kenan Eren",
     "preferencesLabel": "المظهر واللغة"
   }
 }

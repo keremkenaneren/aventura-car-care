@@ -133,12 +133,16 @@
     }
   },
   "Contact": {
-    "eyebrow": "Doğrudan İletişim",
-    "heading": "Stüdyomuzla İletişime Geçin",
-    "description": "Aracınız için uygun bakım ve koruma kapsamını görüşmek üzere doğrudan telefon, WhatsApp veya Instagram üzerinden bize ulaşabilirsiniz.",
+    "eyebrow": "İstanbul · Başakşehir",
+    "heading": "İyi bakım, doğrudan bir sohbetle başlar.",
+    "description": "Arayın veya WhatsApp'tan yazın; aracınız için bakım seçeneklerini birlikte konuşalım. Randevular yalnızca telefon ve WhatsApp üzerinden alınır.",
     "phoneLabel": "Telefon",
     "whatsappLabel": "WhatsApp",
     "instagramLabel": "Instagram",
+    "mapsLabel": "Google Haritalar'da yol tarifi",
+    "addressLabel": "Stüdyomuzu ziyaret edin",
+    "address": "Olimpiyat Bulvarı, İsak Paşa Caddesi No:7, Başakşehir, İstanbul, Turkey 34494",
+    "mobileActionsLabel": "Hızlı iletişim",
     "whatsappHint": "Hızlı bilgi ve fotoğraf paylaşımı",
     "instagramHint": "Güncel uygulamalar ve stüdyo kareleri"
   },
@@ -148,6 +152,7 @@
     "servicesHeading": "Hizmetler",
     "contactHeading": "İletişim",
     "rights": "© {year} AVENTURA PREMIUM CAR CARE. Tüm hakları saklıdır.",
+    "developerCredit": "Designed & Developed by Kerem Kenan Eren",
     "preferencesLabel": "Görünüm & Dil"
   }
 }

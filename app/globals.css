@@ -495,6 +495,100 @@ body {
   }
 }
 
+.contact-orbit {
+  position: absolute;
+  inset-block-start: 4%;
+  inset-inline-end: -12rem;
+  width: min(58vw, 36rem);
+  aspect-ratio: 1;
+  border: 1px solid var(--border-subtle);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.contact-orbit--two {
+  inset-block-start: 12%;
+  inset-inline-end: -8rem;
+  width: min(42vw, 26rem);
+  border-color: var(--border-subtle);
+}
+
+.contact-action,
+.contact-text-link,
+.mobile-contact-action,
+.footer-top-link {
+  transition:
+    color 220ms var(--ease-editorial),
+    background-color 220ms var(--ease-editorial),
+    border-color 220ms var(--ease-editorial),
+    transform 220ms var(--ease-editorial),
+    opacity 220ms var(--ease-editorial);
+}
+
+.contact-action:hover,
+.mobile-contact-action:hover {
+  transform: translateY(-2px);
+}
+
+.contact-action:active,
+.mobile-contact-action:active {
+  transform: scale(0.985);
+}
+
+.contact-action--primary:hover {
+  opacity: 0.9;
+}
+
+.contact-action:not(.contact-action--primary):hover,
+.mobile-contact-action:not(.mobile-contact-action--primary):hover {
+  border-color: var(--border-strong);
+  background-color: var(--surface-hover);
+}
+
+.contact-text-link:hover,
+.footer-top-link:hover {
+  color: var(--text-primary);
+}
+
+.mobile-contact-bar {
+  position: fixed;
+  z-index: 35;
+  inset-inline: 0;
+  inset-block-end: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.625rem;
+  border-block-start: 1px solid var(--border-subtle);
+  padding: 0.625rem var(--space-gutter) calc(0.625rem + env(safe-area-inset-bottom));
+  background-color: var(--bg-glass);
+  backdrop-filter: blur(1rem);
+  -webkit-backdrop-filter: blur(1rem);
+}
+
+.mobile-contact-action {
+  display: inline-flex;
+  min-height: 2.875rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 9999px;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.mobile-contact-action--primary {
+  border-color: var(--accent);
+  background-color: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.footer-top-link {
+  text-underline-offset: 0.2em;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

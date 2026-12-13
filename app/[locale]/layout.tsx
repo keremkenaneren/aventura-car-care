@@ -11,6 +11,7 @@ import type { ReactNode } from "react";
 import "@/app/globals.css";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { MobileContactBar } from "@/components/layout/MobileContactBar";
 import { SmoothScrollProvider } from "@/components/providers/SmoothScrollProvider";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import { IntroPreloader } from "@/components/sections/IntroPreloader";
@@ -139,6 +140,7 @@ export default async function LocaleLayout({
                 {children}
               </main>
               <Footer />
+              <MobileContactBar />
             </SmoothScrollProvider>
           </ThemeProvider>
         </NextIntlClientProvider>
