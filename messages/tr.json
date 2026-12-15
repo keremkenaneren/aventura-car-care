@@ -1,7 +1,7 @@
 {
   "Metadata": {
     "title": "AVENTURA PREMIUM CAR CARE — Otomotiv Bakım & Koruma Stüdyosu",
-    "description": "Lüks ve yüksek performanslı araçlar için boya koruma filmi, seramik kaplama, çok aşamalı boya düzeltme ve detaylı iç bakım hizmetleri.",
+    "description": "İstanbul Başakşehir'de premium araç yıkama, boya düzeltme, detaylı temizlik, seramik kaplama ve boya koruma filmi hizmetleri.",
     "siteName": "AVENTURA PREMIUM CAR CARE"
   },
   "Accessibility": {
@@ -42,7 +42,7 @@
     "eyebrow": "Otomotiv Yüzey Koruma & Detailing",
     "titleLine1": "Kusursuz Yüzey,",
     "titleLine2": "Sessiz Mükemmellik.",
-    "subtitle": "Her panel, her hat ve her materyal için ölçülü ışık altında icra edilen premium araç bakım ve koruma disiplini.",
+    "subtitle": "Araç yıkama, detaylı temizlik ve boya koruma hizmetleri. Uygun işlem, aracın yüzeyi incelendikten sonra belirlenir.",
     "studioBadge": "Ölçülü Işık Disiplini",
     "scrollCue": "Keşfetmek için kaydırın",
     "imageAlt": "Ölçülü stüdyo aydınlatması altında koyu renkli lüks coupe silüeti — örnek stüdyo görseli"
@@ -60,28 +60,28 @@
     "items": {
       "wash": {
         "title": "Premium Araç Yıkama",
-        "description": "Boya, cam, jant ve dış trim yüzeylerine odaklanan; her yüzey için kullanılan sıra ve ekipmanların gözetildiği özenli bir yıkama.",
-        "focus": "Durulama · temizlik · bitiş"
+        "description": "Aracın dış yüzeyi, camları ve jantları için özenli bir yıkama.",
+        "focus": "Dış yüzey · cam · jant"
       },
       "correction": {
         "title": "Boya Düzeltme & Polisaj (Pasta Cila)",
-        "description": "Görünür hare ve yüzey izlerini inceltmek için kontrollü makine polisajı. Uygulama, boyanın incelenmesinden sonra belirlenir.",
-        "focus": "İncele · düzelt · kontrol et"
+        "description": "Boya incelendikten sonra, uygun görülen yüzey izlerini gidermeye yönelik makine polisajı.",
+        "focus": "Boya incelemesi · polisaj"
       },
       "detailing": {
         "title": "İç & Dış Detaylı Temizlik",
-        "description": "Kabin ve dış yüzeylerin kapsamlı temizliği; her malzemeye uygun ürün ve yöntemlerle uygulanır.",
-        "focus": "Kabin · gövde · detaylar"
+        "description": "İç mekânın ve dış yüzeylerin, farklı malzemelere uygun yöntemlerle temizlenmesi.",
+        "focus": "İç mekân · dış yüzey"
       },
       "ceramic": {
         "title": "Seramik Kaplama",
-        "description": "Hazırlanmış boyaya koruyucu katman ve net bir yansıma kazandırmak için uygulanan kaplama. Yüzey hazırlığı sürecin parçasıdır.",
-        "focus": "Hazırla · uygula · incele"
+        "description": "Yüzey hazırlığının ardından boyaya uygulanan koruyucu seramik kaplama.",
+        "focus": "Yüzey hazırlığı · kaplama"
       },
       "ppf": {
         "title": "PPF / TPU 200 Mikron Boya Koruma Filmi",
-        "description": "Araca özel kaplama alanı ve bitişi uygulama öncesinde değerlendirilen şeffaf boya koruma filmi.",
-        "focus": "Planla · uygula · bitir"
+        "description": "Boya yüzeyini korumak için uygulanan şeffaf PPF / TPU film. Kaplama alanı araçla birlikte değerlendirilir.",
+        "focus": "200 mikron · şeffaf film"
       }
     }
   },
@@ -117,19 +117,19 @@
   },
   "Showcase": {
     "eyebrow": "Otomotiv çalışmaları",
-    "heading": "Sekiz siluet. Tek bir özenli kadraj.",
+    "heading": "Sekiz farklı otomotiv formu.",
     "instruction": "Keşfetmek için sürükleyin veya kaydırın",
     "railLabel": "Yatay otomotiv vitrini; araçları keşfetmek için kaydırın",
     "visualLabel": "İllüstratif görsel çalışma · üretici bağlantısı yoktur",
     "models": {
-      "rangeRover": { "name": "Range Rover", "category": "Yontulmuş güçlü form", "line": "Dik profil, sakin bir ışıkla çizildi." },
-      "mercedesBenz": { "name": "Mercedes-Benz", "category": "Modern sedan", "line": "Uzun çizgiler ve ölçülü sadelik." },
-      "mercedesAmg": { "name": "Mercedes-AMG", "category": "Performans formu", "line": "Gölgede tutulan alçak bir duruş." },
-      "gClass": { "name": "G-Class", "category": "Mimari ikon", "line": "Tanıdık bir hat, en yalın hâliyle." },
-      "maybach": { "name": "Maybach", "category": "Üst sınıf siluet", "line": "Uzatılmış profil, yumuşak bir bitiş." },
-      "audi": { "name": "Audi", "category": "İleriye dönük tasarım", "line": "Yansıyan ışık boyunca temiz bir çizgi." },
-      "volkswagen": { "name": "Volkswagen", "category": "Gündelik form", "line": "Özenle kurgulanmış kompakt bir biçim." },
-      "skoda": { "name": "Škoda", "category": "İşlevsel zarafet", "line": "Sade bir sonuca ulaşan uzun tavan çizgisi." }
+      "rangeRover": { "name": "Range Rover", "category": "SUV", "line": "Yüksek gövde ve belirgin oranlar." },
+      "mercedesBenz": { "name": "Mercedes-Benz", "category": "Sedan", "line": "Uzun gövde, dengeli bir profil." },
+      "mercedesAmg": { "name": "Mercedes-AMG", "category": "Coupe", "line": "Alçak tavan çizgisi ve sportif duruş." },
+      "gClass": { "name": "G-Class", "category": "Arazi aracı", "line": "Köşeli gövde ve dik hatlar." },
+      "maybach": { "name": "Maybach", "category": "Sedan", "line": "Uzun profil ve geniş oranlar." },
+      "audi": { "name": "Audi", "category": "Coupe", "line": "Akıcı tavan çizgisi ve geniş duruş." },
+      "volkswagen": { "name": "Volkswagen", "category": "Hatchback", "line": "Kompakt gövde ve kısa çıkıntılar." },
+      "skoda": { "name": "Škoda", "category": "Station wagon", "line": "Uzun tavan çizgisi ve kullanışlı form." }
     }
   },
   "Contact": {

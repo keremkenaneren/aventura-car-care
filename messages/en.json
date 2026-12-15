@@ -1,7 +1,7 @@
 {
   "Metadata": {
     "title": "AVENTURA PREMIUM CAR CARE — Automotive Detailing & Protection Studio",
-    "description": "Paint protection film, ceramic coating, multi-stage paint correction, and bespoke interior care for refined and performance vehicles.",
+    "description": "Premium car washing, paint correction, detailing, ceramic coating, and paint protection film in Başakşehir, Istanbul.",
     "siteName": "AVENTURA PREMIUM CAR CARE"
   },
   "Accessibility": {
@@ -42,7 +42,7 @@
     "eyebrow": "Automotive Surface Protection & Detailing",
     "titleLine1": "Immaculate Finish,",
     "titleLine2": "Quiet Precision.",
-    "subtitle": "A disciplined automotive care studio dedicated to preserving paintwork, materials, and contours under calibrated lighting.",
+    "subtitle": "Car washing, detailing, and paint protection. The right treatment is chosen after assessing the vehicle's surfaces.",
     "studioBadge": "Calibrated Studio Light",
     "scrollCue": "Scroll to explore",
     "imageAlt": "Dark luxury coupe silhouette under calibrated detailing studio lighting — replaceable placeholder visual"
@@ -60,28 +60,28 @@
     "items": {
       "wash": {
         "title": "Premium Car Wash",
-        "description": "A careful wash focused on paint, glass, wheels, and exterior trim, with attention to the order and tools used on each surface.",
-        "focus": "Rinse · clean · finish"
+        "description": "A careful wash for the vehicle's exterior, windows, and wheels.",
+        "focus": "Exterior · glass · wheels"
       },
       "correction": {
         "title": "Paint Correction & Polishing (Pasta Cila)",
-        "description": "Measured machine polishing to refine visible swirls and surface marks. The approach is selected after assessing the paint.",
-        "focus": "Inspect · refine · review"
+        "description": "Machine polishing to address suitable paint marks, after the surface has been assessed.",
+        "focus": "Paint assessment · polishing"
       },
       "detailing": {
         "title": "Interior & Exterior Detailing",
-        "description": "A thorough clean across cabin and exterior surfaces, with products and methods chosen to suit the material.",
-        "focus": "Cabin · body · details"
+        "description": "Interior and exterior cleaning with methods suited to each material.",
+        "focus": "Interior · exterior"
       },
       "ceramic": {
         "title": "Ceramic Coating",
-        "description": "A coating applied to prepared paint to add a protective layer and a clear, reflective finish. Surface preparation is part of the process.",
-        "focus": "Prepare · apply · inspect"
+        "description": "A protective ceramic coating applied after the paint has been prepared.",
+        "focus": "Surface preparation · coating"
       },
       "ppf": {
         "title": "PPF / TPU 200 Micron Paint Protection Film",
-        "description": "Transparent paint protection film, with coverage and finish discussed for the vehicle before installation.",
-        "focus": "Plan · fit · finish"
+        "description": "Clear PPF / TPU film applied to protect paint. Coverage is discussed for each vehicle.",
+        "focus": "200 micron · clear film"
       }
     }
   },
@@ -117,19 +117,19 @@
   },
   "Showcase": {
     "eyebrow": "Automotive studies",
-    "heading": "Eight silhouettes. One considered frame.",
+    "heading": "Eight distinct automotive forms.",
     "instruction": "Drag or scroll to explore",
     "railLabel": "Horizontal automotive showcase; scroll to explore vehicles",
     "visualLabel": "Illustrative visual study · no manufacturer affiliation",
     "models": {
-      "rangeRover": { "name": "Range Rover", "category": "Sculpted utility", "line": "An upright profile, drawn in quiet light." },
-      "mercedesBenz": { "name": "Mercedes-Benz", "category": "Modern saloon", "line": "Long lines meet measured restraint." },
-      "mercedesAmg": { "name": "Mercedes-AMG", "category": "Performance form", "line": "A lower stance, held in shadow." },
-      "gClass": { "name": "G-Class", "category": "Architectural icon", "line": "A familiar outline, reduced to essentials." },
-      "maybach": { "name": "Maybach", "category": "Executive silhouette", "line": "An extended profile with a softer edge." },
-      "audi": { "name": "Audi", "category": "Progressive design", "line": "A clean sweep through reflected light." },
-      "volkswagen": { "name": "Volkswagen", "category": "Everyday form", "line": "A compact shape, carefully composed." },
-      "skoda": { "name": "Škoda", "category": "Practical elegance", "line": "A long roofline, simply resolved." }
+      "rangeRover": { "name": "Range Rover", "category": "SUV", "line": "Upright body and defined proportions." },
+      "mercedesBenz": { "name": "Mercedes-Benz", "category": "Saloon", "line": "Long body with a balanced profile." },
+      "mercedesAmg": { "name": "Mercedes-AMG", "category": "Coupe", "line": "Low roofline and sporty stance." },
+      "gClass": { "name": "G-Class", "category": "Off-road vehicle", "line": "Angular body and upright lines." },
+      "maybach": { "name": "Maybach", "category": "Saloon", "line": "Extended profile and generous proportions." },
+      "audi": { "name": "Audi", "category": "Coupe", "line": "Flowing roofline and broad stance." },
+      "volkswagen": { "name": "Volkswagen", "category": "Hatchback", "line": "Compact body with short overhangs." },
+      "skoda": { "name": "Škoda", "category": "Estate", "line": "Long roofline and practical form." }
     }
   },
   "Contact": {
