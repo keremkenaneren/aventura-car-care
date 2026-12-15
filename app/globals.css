@@ -262,12 +262,20 @@ body {
   padding: clamp(1.5rem, 6vw, 5rem);
 }
 
-.vehicle-silhouette {
-  position: relative;
+.showcase-photo {
   z-index: 1;
   max-width: 100%;
-  overflow: visible;
-  filter: drop-shadow(0 1.5rem 1.25rem color-mix(in srgb, var(--text-primary) 12%, transparent));
+  max-height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 1.5rem 1.25rem color-mix(in srgb, var(--text-primary) 18%, transparent));
+}
+
+[data-theme="light"] .showcase-photo--line-light {
+  filter: brightness(0) drop-shadow(0 1.5rem 1.25rem color-mix(in srgb, var(--text-primary) 18%, transparent));
+}
+
+[data-theme="dark"] .showcase-photo--line-dark {
+  filter: brightness(1.5) drop-shadow(0 1.5rem 1.25rem color-mix(in srgb, var(--text-primary) 20%, transparent));
 }
 
 .showcase-art-glow {
@@ -278,35 +286,35 @@ body {
   background: radial-gradient(circle, color-mix(in srgb, var(--text-primary) 12%, transparent), transparent 68%);
 }
 
-.showcase-art--range .vehicle-silhouette {
+.showcase-art--range .showcase-photo {
   transform: translate(2%, 9%) scale(1.08);
 }
 
-.showcase-art--mercedes .vehicle-silhouette {
+.showcase-art--mercedes .showcase-photo {
   transform: translate(-2%, 4%) scale(0.94);
 }
 
-.showcase-art--amg .vehicle-silhouette {
+.showcase-art--amg .showcase-photo {
   transform: translate(3%, 14%) scale(1.12);
 }
 
-.showcase-art--gclass .vehicle-silhouette {
+.showcase-art--gclass .showcase-photo {
   transform: translate(-1%, 6%) scale(0.9);
 }
 
-.showcase-art--maybach .vehicle-silhouette {
+.showcase-art--maybach .showcase-photo {
   transform: translate(4%, 0) scale(1.02);
 }
 
-.showcase-art--audi .vehicle-silhouette {
+.showcase-art--audi .showcase-photo {
   transform: translate(-4%, 13%) scale(1.1);
 }
 
-.showcase-art--volkswagen .vehicle-silhouette {
+.showcase-art--volkswagen .showcase-photo {
   transform: translate(1%, 9%) scale(0.96);
 }
 
-.showcase-art--skoda .vehicle-silhouette {
+.showcase-art--skoda .showcase-photo {
   transform: translate(-3%, 5%) scale(1.05);
 }
 
@@ -462,35 +470,35 @@ body {
     padding: 1.25rem;
   }
 
-  .showcase-art--range .vehicle-silhouette {
+  .showcase-art--range .showcase-photo {
     transform: translate(3%, 13%) scale(1.18);
   }
 
-  .showcase-art--mercedes .vehicle-silhouette {
+  .showcase-art--mercedes .showcase-photo {
     transform: translate(-4%, 9%) scale(1.08);
   }
 
-  .showcase-art--amg .vehicle-silhouette {
+  .showcase-art--amg .showcase-photo {
     transform: translate(4%, 17%) scale(1.2);
   }
 
-  .showcase-art--gclass .vehicle-silhouette {
+  .showcase-art--gclass .showcase-photo {
     transform: translate(-2%, 8%) scale(1.04);
   }
 
-  .showcase-art--maybach .vehicle-silhouette {
+  .showcase-art--maybach .showcase-photo {
     transform: translate(4%, 7%) scale(1.13);
   }
 
-  .showcase-art--audi .vehicle-silhouette {
+  .showcase-art--audi .showcase-photo {
     transform: translate(-3%, 15%) scale(1.18);
   }
 
-  .showcase-art--volkswagen .vehicle-silhouette {
+  .showcase-art--volkswagen .showcase-photo {
     transform: translate(1%, 12%) scale(1.08);
   }
 
-  .showcase-art--skoda .vehicle-silhouette {
+  .showcase-art--skoda .showcase-photo {
     transform: translate(-4%, 9%) scale(1.16);
   }
 }

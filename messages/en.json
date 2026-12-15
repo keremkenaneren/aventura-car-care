@@ -1,7 +1,7 @@
 {
   "Metadata": {
     "title": "AVENTURA PREMIUM CAR CARE — Automotive Detailing & Protection Studio",
-    "description": "Premium car washing, paint correction, detailing, ceramic coating, and paint protection film in Başakşehir, Istanbul.",
+    "description": "Premium car washing, paint polishing, detailing, ceramic coating, and PPF / TPU paint protection in Başakşehir, Istanbul.",
     "siteName": "AVENTURA PREMIUM CAR CARE"
   },
   "Accessibility": {
@@ -25,8 +25,8 @@
   },
   "Navigation": {
     "services": "Services",
-    "process": "Process",
-    "craft": "Craft",
+    "process": "How It Works",
+    "craft": "Our Approach",
     "contact": "Contact",
     "ctaWhatsApp": "Message on WhatsApp"
   },
@@ -39,24 +39,24 @@
     "viewDetails": "View Details"
   },
   "Hero": {
-    "eyebrow": "Automotive Surface Protection & Detailing",
-    "titleLine1": "Immaculate Finish,",
-    "titleLine2": "Quiet Precision.",
-    "subtitle": "Car washing, detailing, and paint protection. The right treatment is chosen after assessing the vehicle's surfaces.",
-    "studioBadge": "Calibrated Studio Light",
+    "eyebrow": "Car care and protection",
+    "titleLine1": "Care for",
+    "titleLine2": "your vehicle.",
+    "subtitle": "Car washing, paint polishing, detailing, ceramic coating, and paint protection film.",
+    "studioBadge": "Istanbul · Başakşehir",
     "scrollCue": "Scroll to explore",
-    "imageAlt": "Dark luxury coupe silhouette under calibrated detailing studio lighting — replaceable placeholder visual"
+    "imageAlt": "Dark car under studio lights — replaceable sample image"
   },
   "Intro": {
     "ariaLabel": "Opening sequence",
-    "tagline": "Automotive Surface Protection Studio",
+    "tagline": "Car care and protection services",
     "skip": "Skip"
   },
   "Services": {
-    "eyebrow": "Care, in its own element",
-    "heading": "Five ways to work with a surface.",
-    "intro": "Choose a considered starting point. The right treatment depends on the vehicle, its materials, and the finish you want to preserve.",
-    "studyLabel": "Surface study · replaceable visual",
+    "eyebrow": "Our services",
+    "heading": "Car care and protection services.",
+    "intro": "Explore services from premium washing to paint protection film. Call or message us on WhatsApp to ask what suits your vehicle.",
+    "studyLabel": "Sample study · replaceable visual",
     "items": {
       "wash": {
         "title": "Premium Car Wash",
@@ -65,77 +65,76 @@
       },
       "correction": {
         "title": "Paint Correction & Polishing (Pasta Cila)",
-        "description": "Machine polishing to address suitable paint marks, after the surface has been assessed.",
-        "focus": "Paint assessment · polishing"
+        "description": "Paint polishing to help reduce marks and scratches on the vehicle's paintwork.",
+        "focus": "Paintwork · polishing"
       },
       "detailing": {
         "title": "Interior & Exterior Detailing",
-        "description": "Interior and exterior cleaning with methods suited to each material.",
-        "focus": "Interior · exterior"
+        "description": "A detailed clean of the vehicle's interior and exterior surfaces.",
+        "focus": "Interior · exterior cleaning"
       },
       "ceramic": {
         "title": "Ceramic Coating",
-        "description": "A protective ceramic coating applied after the paint has been prepared.",
-        "focus": "Surface preparation · coating"
+        "description": "A ceramic coating applied to help protect the paintwork.",
+        "focus": "Paint protection · coating"
       },
       "ppf": {
         "title": "PPF / TPU 200 Micron Paint Protection Film",
-        "description": "Clear PPF / TPU film applied to protect paint. Coverage is discussed for each vehicle.",
-        "focus": "200 micron · clear film"
+        "description": "Clear 200 micron PPF / TPU film applied to the vehicle's paintwork.",
+        "focus": "Clear film · 200 micron"
       }
     }
   },
   "Process": {
-    "eyebrow": "The detailing experience",
-    "heading": "Look closer. Work with intention.",
-    "lead": "A measured sequence brings the surface into focus before any correction or protection begins.",
-    "visualLabel": "Abstract surface study · replace with studio-owned detailing photography",
+    "eyebrow": "Information and appointments",
+    "heading": "Contact us to choose a service.",
+    "lead": "Call or message us on WhatsApp to ask what suits your vehicle or to make an appointment.",
+    "visualLabel": "Sample vehicle-surface study · replaceable",
     "steps": {
       "inspection": {
-        "title": "Inspection",
-        "description": "Read the surface in considered light and identify what needs attention before choosing a treatment."
+        "title": "Tell us about your vehicle",
+        "description": "Share what you need by phone or WhatsApp."
       },
       "preparation": {
-        "title": "Preparation",
-        "description": "Clean and prepare the chosen area so the next step can be carried out with care."
+        "title": "Ask about services",
+        "description": "Ask about washing, paint polishing, detailing, and protection."
       },
       "protection": {
-        "title": "Protection",
-        "description": "Apply the selected film or coating, then review the finished surface under studio lighting."
+        "title": "Make an appointment",
+        "description": "Appointments are made by phone or WhatsApp."
       }
     }
   },
   "Craft": {
-    "eyebrow": "Studio point of view",
-    "heading": "The difference lives in what the light reveals.",
-    "body": "A quieter way of looking at paint, material, and form. Every decision begins with the surface in front of us.",
+    "eyebrow": "Our approach",
+    "heading": "Care suited to your vehicle.",
+    "body": "We offer car washing, paint polishing, detailing, and paint protection. Service choice depends on the vehicle's condition and needs.",
     "notes": {
-      "light": "Light makes the smallest change visible.",
-      "surface": "Each material asks for its own touch.",
-      "time": "Good work leaves room for attention."
+      "light": "We assess the paint and surface condition.",
+      "surface": "Service is chosen to suit the vehicle and materials.",
+      "time": "Call or message us on WhatsApp for information or an appointment."
     }
   },
   "Showcase": {
-    "eyebrow": "Automotive studies",
-    "heading": "Eight distinct automotive forms.",
-    "instruction": "Drag or scroll to explore",
-    "railLabel": "Horizontal automotive showcase; scroll to explore vehicles",
-    "visualLabel": "Illustrative visual study · no manufacturer affiliation",
+    "eyebrow": "Vehicle images",
+    "heading": "A range of vehicle types.",
+    "instruction": "Scroll to view images",
+    "railLabel": "Vehicle images; scroll to explore",
+    "visualLabel": "Sample image · no customer or manufacturer affiliation",
     "models": {
-      "rangeRover": { "name": "Range Rover", "category": "SUV", "line": "Upright body and defined proportions." },
-      "mercedesBenz": { "name": "Mercedes-Benz", "category": "Saloon", "line": "Long body with a balanced profile." },
-      "mercedesAmg": { "name": "Mercedes-AMG", "category": "Coupe", "line": "Low roofline and sporty stance." },
-      "gClass": { "name": "G-Class", "category": "Off-road vehicle", "line": "Angular body and upright lines." },
-      "maybach": { "name": "Maybach", "category": "Saloon", "line": "Extended profile and generous proportions." },
-      "audi": { "name": "Audi", "category": "Coupe", "line": "Flowing roofline and broad stance." },
-      "volkswagen": { "name": "Volkswagen", "category": "Hatchback", "line": "Compact body with short overhangs." },
-      "skoda": { "name": "Škoda", "category": "Estate", "line": "Long roofline and practical form." }
+      "vehicle01": { "name": "SUV", "category": "Vehicle image", "line": "Side view.", "imageAlt": "Light SUV, side view — sample vehicle image" },
+      "vehicle02": { "name": "Sport saloon", "category": "Vehicle image", "line": "Side view.", "imageAlt": "Red sport saloon, side view — sample vehicle image" },
+      "vehicle03": { "name": "Saloon", "category": "Vehicle image", "line": "Side view.", "imageAlt": "Grey saloon, side view — sample vehicle image" },
+      "vehicle04": { "name": "Saloon", "category": "Vehicle image", "line": "Rear view.", "imageAlt": "Light saloon, rear view — sample vehicle image" },
+      "vehicle05": { "name": "Coupe", "category": "Vehicle illustration", "line": "Side view.", "imageAlt": "Coupe illustration — sample vehicle image" },
+      "vehicle06": { "name": "SUV", "category": "Vehicle illustration", "line": "Side view.", "imageAlt": "SUV illustration — sample vehicle image" },
+      "vehicle07": { "name": "Saloon", "category": "Vehicle image", "line": "Side view.", "imageAlt": "White saloon, side view — sample vehicle image" }
     }
   },
   "Contact": {
     "eyebrow": "Istanbul · Başakşehir",
-    "heading": "Good care begins with a direct conversation.",
-    "description": "Call or message us on WhatsApp to talk through the right care for your vehicle. Appointments are made by phone or WhatsApp only.",
+    "heading": "Contact us for services or an appointment.",
+    "description": "Call us or send a WhatsApp message for information or an appointment.",
     "phoneLabel": "Phone",
     "whatsappLabel": "WhatsApp",
     "instagramLabel": "Instagram",
@@ -147,7 +146,7 @@
     "instagramHint": "Recent studio finishes & updates"
   },
   "Footer": {
-    "tagline": "Automotive surface protection and bespoke detailing studio.",
+    "tagline": "Car washing, detailing, and paint protection services.",
     "navigationHeading": "Navigation",
     "servicesHeading": "Services",
     "contactHeading": "Contact",

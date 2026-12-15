@@ -1,7 +1,7 @@
 {
   "Metadata": {
     "title": "AVENTURA PREMIUM CAR CARE — Otomotiv Bakım & Koruma Stüdyosu",
-    "description": "İstanbul Başakşehir'de premium araç yıkama, boya düzeltme, detaylı temizlik, seramik kaplama ve boya koruma filmi hizmetleri.",
+    "description": "İstanbul Başakşehir'de premium araç yıkama, pasta cila, detaylı temizlik, seramik kaplama ve PPF / TPU boya koruma hizmetleri.",
     "siteName": "AVENTURA PREMIUM CAR CARE"
   },
   "Accessibility": {
@@ -25,8 +25,8 @@
   },
   "Navigation": {
     "services": "Hizmetler",
-    "process": "Süreç",
-    "craft": "Zanaat",
+    "process": "Nasıl çalışıyoruz",
+    "craft": "Yaklaşımımız",
     "contact": "İletişim",
     "ctaWhatsApp": "WhatsApp ile Ulaşın"
   },
@@ -39,24 +39,24 @@
     "viewDetails": "Detayları Gör"
   },
   "Hero": {
-    "eyebrow": "Otomotiv Yüzey Koruma & Detailing",
-    "titleLine1": "Kusursuz Yüzey,",
-    "titleLine2": "Sessiz Mükemmellik.",
-    "subtitle": "Araç yıkama, detaylı temizlik ve boya koruma hizmetleri. Uygun işlem, aracın yüzeyi incelendikten sonra belirlenir.",
-    "studioBadge": "Ölçülü Işık Disiplini",
+    "eyebrow": "Araç bakım ve koruma",
+    "titleLine1": "Aracınız için",
+    "titleLine2": "özenli bakım.",
+    "subtitle": "Araç yıkama, pasta cila, detaylı temizlik, seramik kaplama ve boya koruma filmi hizmetleri.",
+    "studioBadge": "İstanbul · Başakşehir",
     "scrollCue": "Keşfetmek için kaydırın",
-    "imageAlt": "Ölçülü stüdyo aydınlatması altında koyu renkli lüks coupe silüeti — örnek stüdyo görseli"
+    "imageAlt": "Stüdyo ışıkları altında koyu renkli bir otomobil — değiştirilebilir örnek görsel"
   },
   "Intro": {
     "ariaLabel": "Açılış sekansı",
-    "tagline": "Otomotiv Yüzey Koruma Stüdyosu",
+    "tagline": "Araç bakım ve koruma hizmetleri",
     "skip": "Geç"
   },
   "Services": {
-    "eyebrow": "Her yüzeyin kendi yaklaşımı",
-    "heading": "Yüzeylerle çalışmanın beş yolu.",
-    "intro": "Özenle seçilmiş bir başlangıç noktası belirleyin. Uygun işlem araca, malzemelerine ve korumak istediğiniz görünüme göre değişir.",
-    "studyLabel": "Yüzey çalışması · değiştirilebilir görsel",
+    "eyebrow": "Hizmetlerimiz",
+    "heading": "Araç bakım ve koruma hizmetleri.",
+    "intro": "Premium yıkamadan boya koruma filmine kadar hizmetlerimizi inceleyin. Aracınıza uygun seçenek için telefonla veya WhatsApp'tan ulaşın.",
+    "studyLabel": "Temsili çalışma · değiştirilebilir görsel",
     "items": {
       "wash": {
         "title": "Premium Araç Yıkama",
@@ -64,78 +64,77 @@
         "focus": "Dış yüzey · cam · jant"
       },
       "correction": {
-        "title": "Boya Düzeltme & Polisaj (Pasta Cila)",
-        "description": "Boya incelendikten sonra, uygun görülen yüzey izlerini gidermeye yönelik makine polisajı.",
-        "focus": "Boya incelemesi · polisaj"
+        "title": "Boya Düzeltme ve Polisaj (Pasta Cila)",
+        "description": "Boya yüzeyindeki çizik ve izleri azaltmaya yönelik pasta cila uygulaması.",
+        "focus": "Boya yüzeyi · pasta cila"
       },
       "detailing": {
         "title": "İç & Dış Detaylı Temizlik",
-        "description": "İç mekânın ve dış yüzeylerin, farklı malzemelere uygun yöntemlerle temizlenmesi.",
-        "focus": "İç mekân · dış yüzey"
+        "description": "Araç içi ve dış yüzeylerin ayrıntılı temizliği.",
+        "focus": "İç temizlik · dış temizlik"
       },
       "ceramic": {
         "title": "Seramik Kaplama",
-        "description": "Yüzey hazırlığının ardından boyaya uygulanan koruyucu seramik kaplama.",
-        "focus": "Yüzey hazırlığı · kaplama"
+        "description": "Boyayı korumaya yardımcı olan seramik kaplama uygulaması.",
+        "focus": "Boya koruma · kaplama"
       },
       "ppf": {
         "title": "PPF / TPU 200 Mikron Boya Koruma Filmi",
-        "description": "Boya yüzeyini korumak için uygulanan şeffaf PPF / TPU film. Kaplama alanı araçla birlikte değerlendirilir.",
-        "focus": "200 mikron · şeffaf film"
+        "description": "Boya yüzeyine uygulanan şeffaf, 200 mikron PPF / TPU koruma filmi.",
+        "focus": "Şeffaf film · 200 mikron"
       }
     }
   },
   "Process": {
-    "eyebrow": "Detaylandırma deneyimi",
-    "heading": "Yakından bak. Özenle çalış.",
-    "lead": "Ölçülü bir sıra, düzeltme veya koruma başlamadan önce yüzeyi anlaşılır kılar.",
-    "visualLabel": "Soyut yüzey çalışması · stüdyo detay fotoğrafıyla değiştirilebilir",
+    "eyebrow": "Bilgi ve randevu",
+    "heading": "Hizmet seçimi için bize ulaşın.",
+    "lead": "Aracınıza uygun hizmet ve randevu için telefonla arayın veya WhatsApp'tan yazın.",
+    "visualLabel": "Araç yüzeyi için temsili çalışma · değiştirilebilir",
     "steps": {
       "inspection": {
-        "title": "İnceleme",
-        "description": "Yüzeyi uygun ışıkta inceleyin; işlem seçmeden önce dikkat gerektiren noktaları belirleyin."
+        "title": "Aracınızı anlatın",
+        "description": "İhtiyacınızı telefonla veya WhatsApp'tan paylaşın."
       },
       "preparation": {
-        "title": "Hazırlık",
-        "description": "Seçilen alanı temizleyip hazırlayarak sonraki adımın özenle uygulanmasına zemin hazırlayın."
+        "title": "Hizmeti öğrenin",
+        "description": "Yıkama, pasta cila, detaylı temizlik ve koruma seçeneklerini sorun."
       },
       "protection": {
-        "title": "Koruma",
-        "description": "Seçilen filmi veya kaplamayı uygulayın; ardından bitmiş yüzeyi stüdyo ışığında inceleyin."
+        "title": "Randevu alın",
+        "description": "Randevular telefon ve WhatsApp üzerinden alınır."
       }
     }
   },
   "Craft": {
-    "eyebrow": "Stüdyonun bakış açısı",
-    "heading": "Fark, ışığın görünür kıldıklarında saklı.",
-    "body": "Boyaya, malzemeye ve forma daha sakin bir bakış. Her karar, önümüzdeki yüzeyi anlamakla başlar.",
+    "eyebrow": "Yaklaşımımız",
+    "heading": "Aracınıza uygun bakım seçeneği.",
+    "body": "Araç yıkama, pasta cila, detaylı temizlik ve boya koruma hizmetleri sunuyoruz. Seçim aracın durumuna ve ihtiyaca göre yapılır.",
     "notes": {
-      "light": "Işık, en küçük değişimi görünür kılar.",
-      "surface": "Her malzemenin kendine özgü bir dokunuşa ihtiyacı vardır.",
-      "time": "İyi iş, özen için alan bırakır."
+      "light": "Boya ve yüzey durumu değerlendirilir.",
+      "surface": "Uygun hizmet araç ve malzemeye göre belirlenir.",
+      "time": "Bilgi ve randevu için telefon veya WhatsApp'tan ulaşın."
     }
   },
   "Showcase": {
-    "eyebrow": "Otomotiv çalışmaları",
-    "heading": "Sekiz farklı otomotiv formu.",
-    "instruction": "Keşfetmek için sürükleyin veya kaydırın",
-    "railLabel": "Yatay otomotiv vitrini; araçları keşfetmek için kaydırın",
-    "visualLabel": "İllüstratif görsel çalışma · üretici bağlantısı yoktur",
+    "eyebrow": "Araç görselleri",
+    "heading": "Farklı araç tipleri.",
+    "instruction": "Görselleri kaydırın",
+    "railLabel": "Araç görselleri; keşfetmek için kaydırın",
+    "visualLabel": "Örnek görsel · müşteri veya üretici bağlantısı yoktur",
     "models": {
-      "rangeRover": { "name": "Range Rover", "category": "SUV", "line": "Yüksek gövde ve belirgin oranlar." },
-      "mercedesBenz": { "name": "Mercedes-Benz", "category": "Sedan", "line": "Uzun gövde, dengeli bir profil." },
-      "mercedesAmg": { "name": "Mercedes-AMG", "category": "Coupe", "line": "Alçak tavan çizgisi ve sportif duruş." },
-      "gClass": { "name": "G-Class", "category": "Arazi aracı", "line": "Köşeli gövde ve dik hatlar." },
-      "maybach": { "name": "Maybach", "category": "Sedan", "line": "Uzun profil ve geniş oranlar." },
-      "audi": { "name": "Audi", "category": "Coupe", "line": "Akıcı tavan çizgisi ve geniş duruş." },
-      "volkswagen": { "name": "Volkswagen", "category": "Hatchback", "line": "Kompakt gövde ve kısa çıkıntılar." },
-      "skoda": { "name": "Škoda", "category": "Station wagon", "line": "Uzun tavan çizgisi ve kullanışlı form." }
+      "vehicle01": { "name": "SUV", "category": "Araç görseli", "line": "Yandan görünüm.", "imageAlt": "Açık renkli SUV, yandan görünüm — örnek araç görseli" },
+      "vehicle02": { "name": "Spor sedan", "category": "Araç görseli", "line": "Yandan görünüm.", "imageAlt": "Kırmızı spor sedan, yandan görünüm — örnek araç görseli" },
+      "vehicle03": { "name": "Sedan", "category": "Araç görseli", "line": "Yandan görünüm.", "imageAlt": "Gri sedan, yandan görünüm — örnek araç görseli" },
+      "vehicle04": { "name": "Sedan", "category": "Araç görseli", "line": "Arkadan görünüm.", "imageAlt": "Açık renkli sedan, arkadan görünüm — örnek araç görseli" },
+      "vehicle05": { "name": "Coupe", "category": "Araç çizimi", "line": "Yandan görünüm.", "imageAlt": "Coupe çizimi — örnek araç görseli" },
+      "vehicle06": { "name": "SUV", "category": "Araç çizimi", "line": "Yandan görünüm.", "imageAlt": "SUV çizimi — örnek araç görseli" },
+      "vehicle07": { "name": "Sedan", "category": "Araç görseli", "line": "Yandan görünüm.", "imageAlt": "Beyaz sedan, yandan görünüm — örnek araç görseli" }
     }
   },
   "Contact": {
     "eyebrow": "İstanbul · Başakşehir",
-    "heading": "İyi bakım, doğrudan bir sohbetle başlar.",
-    "description": "Arayın veya WhatsApp'tan yazın; aracınız için bakım seçeneklerini birlikte konuşalım. Randevular yalnızca telefon ve WhatsApp üzerinden alınır.",
+    "heading": "Hizmet ve randevu için bize ulaşın.",
+    "description": "Bilgi almak ve randevu oluşturmak için telefonla arayın veya WhatsApp'tan yazın.",
     "phoneLabel": "Telefon",
     "whatsappLabel": "WhatsApp",
     "instagramLabel": "Instagram",
@@ -147,7 +146,7 @@
     "instagramHint": "Güncel uygulamalar ve stüdyo kareleri"
   },
   "Footer": {
-    "tagline": "Otomotiv yüzey koruma ve premium detailing stüdyosu.",
+    "tagline": "Araç yıkama, temizlik ve boya koruma hizmetleri.",
     "navigationHeading": "Gezinme",
     "servicesHeading": "Hizmetler",
     "contactHeading": "İletişim",
