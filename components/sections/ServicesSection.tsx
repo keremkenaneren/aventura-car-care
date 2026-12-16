@@ -1,8 +1,17 @@
 import { Plus } from "lucide-react";
 import { TextReveal } from "@/components/motion/AnimationPrimitives";
+import { PhotoArea } from "@/components/ui/PhotoArea";
 import { useTranslations } from "next-intl";
 
 const SERVICE_KEYS = ["wash", "correction", "detailing", "ceramic", "ppf"] as const;
+
+const SERVICE_IMAGES = {
+  wash: "https://images.unsplash.com/photo-1795165308681-373caf3c3640?auto=format&fit=crop&w=1400&q=85",
+  correction: "https://images.unsplash.com/photo-1795165315793-854d5acb90c7?auto=format&fit=crop&w=1400&q=85",
+  detailing: "https://images.unsplash.com/photo-1746079074522-2b14240d932c?auto=format&fit=crop&w=1400&q=85",
+  ceramic: "https://images.unsplash.com/photo-1761934658038-d0e6792378b1?auto=format&fit=crop&w=1400&q=85",
+  ppf: "https://images.unsplash.com/photo-1780586585338-c56fe47b49f4?auto=format&fit=crop&w=1400&q=85",
+} as const;
 
 export function ServicesSection() {
   const t = useTranslations("Services");
@@ -42,14 +51,13 @@ export function ServicesSection() {
                   <Plus className="h-4 w-4" strokeWidth={1.5} aria-hidden="true" />
                 </span>
               </summary>
-              <div className="grid gap-6 pb-7 sm:grid-cols-12 sm:pb-9">
-                <div className={`service-study service-study--${key} relative min-h-44 overflow-hidden border border-[var(--border-subtle)] sm:col-span-4 sm:min-h-52`}>
-                  <span className="service-study-mark" aria-hidden="true" />
-                  <span className="absolute bottom-3 start-4 text-[0.625rem] uppercase tracking-[0.18em] text-[var(--text-muted)] editorial-tracking">
-                    {t("studyLabel")}
-                  </span>
-                </div>
-                <div className="flex flex-col justify-center sm:col-span-7 sm:col-start-6">
+              <div className="service-details grid gap-6 pb-7 sm:grid-cols-12 sm:pb-9">
+                <PhotoArea
+                  src={SERVICE_IMAGES[key]}
+                  alt={t(`items.${key}.imageAlt`)}
+                  className="service-photo-frame relative min-h-44 overflow-hidden border border-[var(--border-subtle)] sm:min-h-52"
+                />
+                <div className="service-copy flex flex-col justify-center">
                   <p className="max-w-xl text-sm leading-relaxed text-[var(--text-secondary)] sm:text-base">
                     {t(`items.${key}.description`)}
                   </p>

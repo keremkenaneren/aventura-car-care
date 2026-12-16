@@ -27,10 +27,16 @@ All studio photography should be real, licensed, or studio-owned imagery with **
 
 ### Images to replace
 - `public/images/hero-placeholder.jpg`: replace the hero's debadged coupe placeholder with an AVENTURA-owned or licensed studio photograph.
-- Services: replace the five abstract CSS studies with AVENTURA-owned or licensed close-up photos for Premium Car Wash, Paint Correction & Polishing, Interior & Exterior Detailing, Ceramic Coating, and PPF / TPU 200 Micron Paint Protection Film.
-- Detailing experience: replace the abstract surface graphic with an AVENTURA-owned or licensed paint/detailing macro. Do not present it as a before/after result.
 
-The hero image is the current raster placeholder. The service panels and detailing surface graphic are CSS/SVG artwork. When replacing visuals, use `next/image`, provide localized meaningful alt text, and keep below-the-fold images lazy-loaded.
+The hero image is the only remaining replaceable image. Service and process photos are remote Unsplash images, loaded with `next/image`, given localized alt text, and shown in monochrome in both themes. If a remote photo fails, its photo frame is removed and the remaining content expands into the available space.
+
+### Unsplash photo sources
+- [Foam car wash](https://unsplash.com/photos/black-car-being-washed-with-water-c9QxkSh-L0g)
+- [Paint polishing](https://unsplash.com/photos/person-polishing-black-car-paint-QBUZNh6KxUI)
+- [Interior seat cleaning](https://unsplash.com/photos/a-man-cleans-a-car-seat-inside-the-vehicle-diTehTl5O-c)
+- [Ceramic coated paint and microfiber](https://unsplash.com/photos/a-microfiber-cloth-rests-on-a-shiny-blue-car-qy20XW0tSlw)
+- [Hydrophobic paint surface](https://unsplash.com/photos/water-droplets-on-a-metallic-gray-car-hood-tbHzrVqZzbA)
+- [Water droplets on car body](https://unsplash.com/photos/a-close-up-of-a-car-with-water-droplets-on-it-yu0U49oj03U)
 
 ## Animation Architecture
 Reusable GSAP + ScrollTrigger utilities live in `lib/animation.ts` and `components/motion/AnimationPrimitives.tsx`:

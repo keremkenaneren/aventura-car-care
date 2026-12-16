@@ -56,32 +56,36 @@
     "eyebrow": "Hizmetlerimiz",
     "heading": "Araç bakım ve koruma hizmetleri.",
     "intro": "Premium yıkamadan boya koruma filmine kadar hizmetlerimizi inceleyin. Aracınıza uygun seçenek için telefonla veya WhatsApp'tan ulaşın.",
-    "studyLabel": "Temsili çalışma · değiştirilebilir görsel",
     "items": {
       "wash": {
         "title": "Premium Araç Yıkama",
         "description": "Aracın dış yüzeyi, camları ve jantları için özenli bir yıkama.",
-        "focus": "Dış yüzey · cam · jant"
+        "focus": "Dış yüzey · cam · jant",
+        "imageAlt": "Köpükle yıkanan koyu renkli otomobil"
       },
       "correction": {
         "title": "Boya Düzeltme ve Polisaj (Pasta Cila)",
         "description": "Boya yüzeyindeki çizik ve izleri azaltmaya yönelik pasta cila uygulaması.",
-        "focus": "Boya yüzeyi · pasta cila"
+        "focus": "Boya yüzeyi · pasta cila",
+        "imageAlt": "Koyu renkli otomobilin boya yüzeyinde polisaj uygulaması"
       },
       "detailing": {
         "title": "İç & Dış Detaylı Temizlik",
         "description": "Araç içi ve dış yüzeylerin ayrıntılı temizliği.",
-        "focus": "İç temizlik · dış temizlik"
+        "focus": "İç temizlik · dış temizlik",
+        "imageAlt": "Araç koltuğunun iç detay temizliği"
       },
       "ceramic": {
         "title": "Seramik Kaplama",
         "description": "Boyayı korumaya yardımcı olan seramik kaplama uygulaması.",
-        "focus": "Boya koruma · kaplama"
+        "focus": "Boya koruma · kaplama",
+        "imageAlt": "Seramik kaplamalı araç yüzeyinde mikrofiber bez"
       },
       "ppf": {
         "title": "PPF / TPU 200 Mikron Boya Koruma Filmi",
         "description": "Boya yüzeyine uygulanan şeffaf, 200 mikron PPF / TPU koruma filmi.",
-        "focus": "Şeffaf film · 200 mikron"
+        "focus": "Şeffaf film · 200 mikron",
+        "imageAlt": "Su damlacıklarının göründüğü parlak araç kaportası"
       }
     }
   },
@@ -89,6 +93,7 @@
     "eyebrow": "Bilgi ve randevu",
     "heading": "Hizmet seçimi için bize ulaşın.",
     "lead": "Aracınıza uygun hizmet ve randevu için telefonla arayın veya WhatsApp'tan yazın.",
+    "imageAlt": "Araç kaportasında su damlacıkları ve yüzey yansıması",
     "steps": {
       "inspection": {
         "title": "Aracınızı anlatın",

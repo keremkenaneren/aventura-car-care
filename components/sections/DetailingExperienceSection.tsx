@@ -1,5 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
-import { MaskedReveal, Parallax, TextReveal } from "@/components/motion/AnimationPrimitives";
+import { TextReveal } from "@/components/motion/AnimationPrimitives";
+import { PhotoArea } from "@/components/ui/PhotoArea";
 import { useTranslations } from "next-intl";
 
 const STEPS = ["inspection", "preparation", "protection"] as const;
@@ -28,24 +29,18 @@ export function DetailingExperienceSection() {
           </p>
         </div>
 
-        <div className="mt-12 grid overflow-hidden border border-[var(--border-subtle)] bg-[var(--bg-elevated)] lg:grid-cols-12">
-          <div className="relative min-h-72 overflow-hidden sm:min-h-96 lg:col-span-7">
-            <MaskedReveal className="absolute inset-0" direction="up">
-              <Parallax className="detail-surface absolute inset-0" yPercent={-8}>
-                <div data-reveal-media className="detail-surface-inner">
-                  <span className="detail-surface-ring detail-surface-ring--one" />
-                  <span className="detail-surface-ring detail-surface-ring--two" />
-                  <span className="detail-surface-highlight" />
-                  <span className="detail-surface-grid" />
-                </div>
-              </Parallax>
-            </MaskedReveal>
-            <span className="absolute end-5 top-5 z-10 text-xs tracking-[0.18em] text-[var(--text-secondary)] sm:end-8 sm:top-8" dir="ltr">
+        <div className="process-panel mt-12 grid overflow-hidden border border-[var(--border-subtle)] bg-[var(--bg-elevated)] lg:grid-cols-12">
+          <PhotoArea
+            src="https://images.unsplash.com/photo-1638821724715-a01fd4f0c321?auto=format&fit=crop&w=1800&q=85"
+            alt={t("imageAlt")}
+            className="detail-photo-frame relative min-h-72 overflow-hidden sm:min-h-96"
+          >
+            <span className="absolute end-5 top-5 z-10 text-xs tracking-[0.18em] text-white sm:end-8 sm:top-8" dir="ltr">
               A—01
             </span>
-          </div>
+          </PhotoArea>
 
-          <ol className="flex flex-col justify-center divide-y divide-[var(--border-subtle)] lg:col-span-5">
+          <ol className="process-list flex flex-col justify-center divide-y divide-[var(--border-subtle)] lg:col-span-12">
             {STEPS.map((key, index) => (
               <li key={key} className="group grid grid-cols-[3rem_1fr_auto] items-start gap-3 px-5 py-6 sm:px-8 sm:py-8">
                 <span className="pt-1 text-xs tracking-[0.16em] text-[var(--text-muted)]" dir="ltr">

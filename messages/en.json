@@ -56,32 +56,36 @@
     "eyebrow": "Our services",
     "heading": "Car care and protection services.",
     "intro": "Explore services from premium washing to paint protection film. Call or message us on WhatsApp to ask what suits your vehicle.",
-    "studyLabel": "Sample study · replaceable visual",
     "items": {
       "wash": {
         "title": "Premium Car Wash",
         "description": "A careful wash for the vehicle's exterior, windows, and wheels.",
-        "focus": "Exterior · glass · wheels"
+        "focus": "Exterior · glass · wheels",
+        "imageAlt": "Dark car being washed with foam"
       },
       "correction": {
         "title": "Paint Correction & Polishing (Pasta Cila)",
         "description": "Paint polishing to help reduce marks and scratches on the vehicle's paintwork.",
-        "focus": "Paintwork · polishing"
+        "focus": "Paintwork · polishing",
+        "imageAlt": "Polishing the paintwork of a dark car"
       },
       "detailing": {
         "title": "Interior & Exterior Detailing",
         "description": "A detailed clean of the vehicle's interior and exterior surfaces.",
-        "focus": "Interior · exterior cleaning"
+        "focus": "Interior · exterior cleaning",
+        "imageAlt": "Detailed cleaning of a car seat"
       },
       "ceramic": {
         "title": "Ceramic Coating",
         "description": "A ceramic coating applied to help protect the paintwork.",
-        "focus": "Paint protection · coating"
+        "focus": "Paint protection · coating",
+        "imageAlt": "Microfiber cloth on ceramic-coated car paint"
       },
       "ppf": {
         "title": "PPF / TPU 200 Micron Paint Protection Film",
         "description": "Clear 200 micron PPF / TPU film applied to the vehicle's paintwork.",
-        "focus": "Clear film · 200 micron"
+        "focus": "Clear film · 200 micron",
+        "imageAlt": "Water droplets on glossy car paint"
       }
     }
   },
@@ -89,6 +93,7 @@
     "eyebrow": "Information and appointments",
     "heading": "Contact us to choose a service.",
     "lead": "Call or message us on WhatsApp to ask what suits your vehicle or to make an appointment.",
+    "imageAlt": "Water droplets and reflections on a car body",
     "steps": {
       "inspection": {
         "title": "Tell us about your vehicle",
