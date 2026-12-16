@@ -27,11 +27,10 @@ All studio photography should be real, licensed, or studio-owned imagery with **
 
 ### Images to replace
 - `public/images/hero-placeholder.jpg`: replace the hero's debadged coupe placeholder with an AVENTURA-owned or licensed studio photograph.
-- `public/images/showcase/vehicle-01.webp` through `vehicle-07.webp`: supplied sample vehicle visuals used in the automotive showcase. They are illustrative only, are not customer vehicles, and do not imply manufacturer affiliation. Replace them with AVENTURA-owned or licensed studio images before treating the showcase as real work.
 - Services: replace the five abstract CSS studies with AVENTURA-owned or licensed close-up photos for Premium Car Wash, Paint Correction & Polishing, Interior & Exterior Detailing, Ceramic Coating, and PPF / TPU 200 Micron Paint Protection Film.
 - Detailing experience: replace the abstract surface graphic with an AVENTURA-owned or licensed paint/detailing macro. Do not present it as a before/after result.
 
-The hero and seven showcase visuals are the current raster placeholders. The service panels and detailing macro are CSS/SVG artwork. When replacing visuals, use `next/image`, provide localized meaningful alt text, and keep below-the-fold images lazy-loaded.
+The hero image is the current raster placeholder. The service panels and detailing surface graphic are CSS/SVG artwork. When replacing visuals, use `next/image`, provide localized meaningful alt text, and keep below-the-fold images lazy-loaded.
 
 ## Animation Architecture
 Reusable GSAP + ScrollTrigger utilities live in `lib/animation.ts` and `components/motion/AnimationPrimitives.tsx`:

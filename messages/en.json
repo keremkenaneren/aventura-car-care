@@ -89,7 +89,6 @@
     "eyebrow": "Information and appointments",
     "heading": "Contact us to choose a service.",
     "lead": "Call or message us on WhatsApp to ask what suits your vehicle or to make an appointment.",
-    "visualLabel": "Sample vehicle-surface study · replaceable",
     "steps": {
       "inspection": {
         "title": "Tell us about your vehicle",
@@ -116,19 +115,19 @@
     }
   },
   "Showcase": {
-    "eyebrow": "Vehicle images",
-    "heading": "A range of vehicle types.",
-    "instruction": "Scroll to view images",
-    "railLabel": "Vehicle images; scroll to explore",
-    "visualLabel": "Sample image · no customer or manufacturer affiliation",
-    "models": {
-      "vehicle01": { "name": "SUV", "category": "Vehicle image", "line": "Side view.", "imageAlt": "Light SUV, side view — sample vehicle image" },
-      "vehicle02": { "name": "Sport saloon", "category": "Vehicle image", "line": "Side view.", "imageAlt": "Red sport saloon, side view — sample vehicle image" },
-      "vehicle03": { "name": "Saloon", "category": "Vehicle image", "line": "Side view.", "imageAlt": "Grey saloon, side view — sample vehicle image" },
-      "vehicle04": { "name": "Saloon", "category": "Vehicle image", "line": "Rear view.", "imageAlt": "Light saloon, rear view — sample vehicle image" },
-      "vehicle05": { "name": "Coupe", "category": "Vehicle illustration", "line": "Side view.", "imageAlt": "Coupe illustration — sample vehicle image" },
-      "vehicle06": { "name": "SUV", "category": "Vehicle illustration", "line": "Side view.", "imageAlt": "SUV illustration — sample vehicle image" },
-      "vehicle07": { "name": "Saloon", "category": "Vehicle image", "line": "Side view.", "imageAlt": "White saloon, side view — sample vehicle image" }
+    "eyebrow": "Vehicle care profiles",
+    "heading": "Detailing & care specifications.",
+    "instruction": "Scroll to explore the cards",
+    "railLabel": "Vehicle detailing and care specification cards; scroll to explore",
+    "cars": {
+      "bmw3": { "segment": "SPORT SALOON", "name": "BMW 3 Series (G20)", "care": { "item1": "Brush-free, pH-neutral foam for sharp body lines and the M Sport diffuser channels.", "item2": "Scratch-conscious microfiber drying for the gloss-black Shadow Line window trim.", "item3": "Iron fallout and brake dust removal from multi-spoke alloy wheels." } },
+      "mercedesC": { "segment": "COMPACT LUXURY SALOON", "name": "Mercedes-Benz C-Class (W206)", "care": { "item1": "Pure-water rinsing to help prevent limescale on grille star details and chrome surrounds.", "item2": "Anti-static dust care for delicate piano-black center-console surfaces.", "item3": "pH-balanced deep cleaning for ARTICO leather and microfiber upholstery." } },
+      "audiA6": { "segment": "EXECUTIVE SALOON", "name": "Audi A6 (C8)", "care": { "item1": "Detailed steam and soft-brush cleaning for the wide Singleframe grille mesh.", "item2": "Optical-clarity care for Matrix LED lenses and sensor surfaces.", "item3": "Matte-finish protection for aluminum door sills and interior trim." } },
+      "bmw5": { "segment": "UPPER-CLASS SALOON", "name": "BMW 5 Series (G30 / G60)", "care": { "item1": "Two-bucket washing to help prevent swirls and fine scratches across broad body panels.", "item2": "Low-pressure detailing around the kidney grille and active air flaps.", "item3": "Natural matte-finish care for Nappa leather seats and steering wheel surfaces." } },
+      "mercedesE": { "segment": "BUSINESS SALOON", "name": "Mercedes-Benz E-Class (W214)", "care": { "item1": "Mark-free air drying around flush door handles and chrome window trim.", "item2": "A dedicated, chemical-free solution for the large interior display and wood or metal trim.", "item3": "Tar and road-residue removal along the long wheelbase sill lines." } },
+      "bmwX5": { "segment": "PREMIUM SAV / SUV", "name": "BMW X5 (G05)", "care": { "item1": "Deep pressure rinsing for the tall body, roof rails, and wide wheel arches.", "item2": "Matte-satin protection for wide performance tires and brake calipers.", "item3": "Silicone-based flexibility care for the split powered tailgate seals." } },
+      "mercedesGLC": { "segment": "LUXURY MID-SIZE SUV", "name": "Mercedes-Benz GLC (X254)", "care": { "item1": "UV-protective renewal for matte-plastic wheel-arch cladding and lower bumper diffusers.", "item2": "Careful inspection and cleaning of panoramic-roof seals and water channels.", "item3": "Oxidation and stain care for aluminum side-step surfaces." } },
+      "volvoXC90": { "segment": "FLAGSHIP SUV", "name": "Volvo XC90", "care": { "item1": "Deep hygiene care for the light Scandinavian leather and natural-wood interior.", "item2": "Insect and resin residue removal from the vertical grille and Thor's Hammer headlamp units.", "item3": "Hydrophobic visibility treatment for the broad glass surfaces." } }
     }
   },
   "Contact": {

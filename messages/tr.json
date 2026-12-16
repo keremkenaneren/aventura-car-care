@@ -89,7 +89,6 @@
     "eyebrow": "Bilgi ve randevu",
     "heading": "Hizmet seçimi için bize ulaşın.",
     "lead": "Aracınıza uygun hizmet ve randevu için telefonla arayın veya WhatsApp'tan yazın.",
-    "visualLabel": "Araç yüzeyi için temsili çalışma · değiştirilebilir",
     "steps": {
       "inspection": {
         "title": "Aracınızı anlatın",
@@ -116,19 +115,19 @@
     }
   },
   "Showcase": {
-    "eyebrow": "Araç görselleri",
-    "heading": "Farklı araç tipleri.",
-    "instruction": "Görselleri kaydırın",
-    "railLabel": "Araç görselleri; keşfetmek için kaydırın",
-    "visualLabel": "Örnek görsel · müşteri veya üretici bağlantısı yoktur",
-    "models": {
-      "vehicle01": { "name": "SUV", "category": "Araç görseli", "line": "Yandan görünüm.", "imageAlt": "Açık renkli SUV, yandan görünüm — örnek araç görseli" },
-      "vehicle02": { "name": "Spor sedan", "category": "Araç görseli", "line": "Yandan görünüm.", "imageAlt": "Kırmızı spor sedan, yandan görünüm — örnek araç görseli" },
-      "vehicle03": { "name": "Sedan", "category": "Araç görseli", "line": "Yandan görünüm.", "imageAlt": "Gri sedan, yandan görünüm — örnek araç görseli" },
-      "vehicle04": { "name": "Sedan", "category": "Araç görseli", "line": "Arkadan görünüm.", "imageAlt": "Açık renkli sedan, arkadan görünüm — örnek araç görseli" },
-      "vehicle05": { "name": "Coupe", "category": "Araç çizimi", "line": "Yandan görünüm.", "imageAlt": "Coupe çizimi — örnek araç görseli" },
-      "vehicle06": { "name": "SUV", "category": "Araç çizimi", "line": "Yandan görünüm.", "imageAlt": "SUV çizimi — örnek araç görseli" },
-      "vehicle07": { "name": "Sedan", "category": "Araç görseli", "line": "Yandan görünüm.", "imageAlt": "Beyaz sedan, yandan görünüm — örnek araç görseli" }
+    "eyebrow": "Araç bakım profilleri",
+    "heading": "Detailing & bakım spesifikasyonları.",
+    "instruction": "Kartları kaydırarak inceleyin",
+    "railLabel": "Araç bakım spesifikasyon kartları; keşfetmek için kaydırın",
+    "cars": {
+      "bmw3": { "segment": "SPORT SEDAN", "name": "BMW 3 Serisi (G20)", "care": { "item1": "Keskin kaporta hatları ve M-Sport difüzör kanallarında fırçasız, pH-nötr köpük uygulaması.", "item2": "Parlak siyah (Shadow Line) cam çıtaları için çizik önleyici mikrofiber kurulama.", "item3": "Çok kollu alaşım jantlarda demir tozu ve balata kalıntısı arındırma." } },
+      "mercedesC": { "segment": "KOMPAKT LÜKS SEDAN", "name": "Mercedes-Benz C Serisi (W206)", "care": { "item1": "Ön panjur yıldız detayları ve krom çerçevelerde kireç lekesi önleyici saf su durulaması.", "item2": "Hassas piyano black (parlak siyah) iç konsol yüzeylerinde anti-statik toz koruma.", "item3": "Artico deri ve mikrofiber koltuk döşemelerinde pH dengeli derin temizlik." } },
+      "audiA6": { "segment": "EXECUTIVE SEDAN", "name": "Audi A6 (C8)", "care": { "item1": "Geniş Singleframe ön ızgara peteklerinde detaylı buhar ve yumuşak uçlu fırça temizliği.", "item2": "Matrix LED far camları ve sensör yüzeylerinde optik netlik koruyucu bakım.", "item3": "Alüminyum kapı eşikleri ve iç trimlerde mat doku koruyucu uygulama." } },
+      "bmw5": { "segment": "ÜST SINIF SEDAN", "name": "BMW 5 Serisi (G30 / G60)", "care": { "item1": "Geniş gövde panellerinde hare ve kılcal çizik oluşumunu engelleyen çift kova yıkama tekniği.", "item2": "Böbrek ızgara ve aktif hava kanatçıklarında basınçsız detaylı arındırma.", "item3": "Nappa deri koltuk ve direksiyon yüzeylerinde matlaştırıcı doğal bakım kürü." } },
+      "mercedesE": { "segment": "BUSINESS SEDAN", "name": "Mercedes-Benz E Serisi (W214)", "care": { "item1": "Gizli kapı kolları ve krom cam hatlarında iz bırakmayan hava üflemeli kurulama.", "item2": "Büyük boyutlu iç ekran ve ahşap/metal trimlerde kimyasal içermeyen özel solüsyon.", "item3": "Uzun dingil mesafeli marşpiyel hatlarında zift ve yol kalıntısı temizliği." } },
+      "bmwX5": { "segment": "PREMIUM SAV / SUV", "name": "BMW X5 (G05)", "care": { "item1": "Yüksek gövde, tavan rayları ve geniş çamurluk davlumbazlarında derin basınçlı arındırma.", "item2": "Geniş tabanlı performans lastikleri ve kaliperlerde mat saten koruyucu uygulama.", "item3": "Çift parçalı elektrikli bagaj kapağı fitillerinde silikon bazlı esneklik bakımı." } },
+      "mercedesGLC": { "segment": "LÜKS ORTA BOY SUV", "name": "Mercedes-Benz GLC (X254)", "care": { "item1": "Mat plastik çamurluk dodikleri ve alt tampon difüzörlerinde UV koruyucu yenileme.", "item2": "Panoramik cam tavan fitilleri ve su tahliye kanallarında hassas kontrol ve temizlik.", "item3": "Yan basamak alüminyum yüzeylerinde oksitlenme ve leke giderici bakım." } },
+      "volvoXC90": { "segment": "AMİRAL GEMİSİ SUV", "name": "Volvo XC90", "care": { "item1": "İskandinav minimalist açık renk deri ve doğal ahşap iç mekânda derin hijyen bakımı.", "item2": "Dikey ön panjur ve Thor'un Çekici far bloklarında böcek/reçine kalıntısı temizliği.", "item3": "Geniş cam yüzeylerde su itici (hidrofobik) görüş netliği uygulaması." } }
     }
   },
   "Contact": {

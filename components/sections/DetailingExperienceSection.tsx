@@ -40,9 +40,6 @@ export function DetailingExperienceSection() {
                 </div>
               </Parallax>
             </MaskedReveal>
-            <p className="absolute bottom-5 start-5 z-10 max-w-56 border-s border-[var(--text-primary)]/50 ps-3 text-xs leading-relaxed text-[var(--text-secondary)] sm:bottom-8 sm:start-8">
-              {t("visualLabel")}
-            </p>
             <span className="absolute end-5 top-5 z-10 text-xs tracking-[0.18em] text-[var(--text-secondary)] sm:end-8 sm:top-8" dir="ltr">
               A—01
             </span>
